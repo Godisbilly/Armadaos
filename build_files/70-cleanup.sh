@@ -86,3 +86,9 @@ rm -rf \
     /usr/lib/firmware/rtl_nic \
     /usr/lib/firmware/ti-connectivity \
     /usr/lib/firmware/xe
+
+# thyme's CS35L41 tuning is vendored in system_files, not distro firmware;
+# the generic firmware cleanup above would otherwise delete it.
+if [ "${ARMADA_DEVICE:-}" = "sm8250-xiaomi-thyme" ]; then
+    cp -a /ctx/system_files/usr/lib/firmware/cirrus /usr/lib/firmware/
+fi

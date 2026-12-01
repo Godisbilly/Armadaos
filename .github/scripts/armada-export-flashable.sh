@@ -133,8 +133,8 @@ case "$DEVICE" in
         ( cd "$MNT/usr/lib/modules/$KVER" && \
           echo "--- st-fts modules:"; find . -iname '*fts*' -o -iname '*stfts*' | head; \
           echo "--- touch firmware:"; find "$MNT"/usr/lib/firmware -iname '*ftb*' -o -iname '*fts*' | head -12; \
-          echo "--- dts touch node:"; strings "$DTB" | grep -i -E 'fts|touch' | head -8; \
-          echo "--- audio firmware:"; ls "$MNT/usr/lib/firmware/cirrus" 2>/dev/null | head -8; \
+          echo "--- dts touch node:"; strings "$DTB" | grep -i -E 'fts|touch' | head -8 || true; \
+          echo "--- audio firmware:"; ls "$MNT/usr/lib/firmware/cirrus" 2>/dev/null | head -8 || true; \
           echo "--- usb gadget modules:"; find . -path '*gadget*' -name '*.ko*' | head -8 ) 2>&1 | tee "$OUT/touchchain.log"
         ;;
 esac
@@ -157,8 +157,8 @@ else
     # vendored in system_files/usr/lib/firmware and installed by the
     # container build (20-install-kernel copies the tree); the ST FTS
     # touch firmware ships from the vendor image the same way. Only audit.
-    echo "--- thyme firmware:"; ls "$MNT/usr/lib/firmware/qcom/sm8250/umi" 2>/dev/null | head -8
-    ls "$MNT/usr/lib/firmware/ath11k/QCA6390/hw2.0" 2>/dev/null | head -5
+    echo "--- thyme firmware:"; ls "$MNT/usr/lib/firmware/qcom/sm8250/umi" 2>/dev/null | head -8 || true
+    ls "$MNT/usr/lib/firmware/ath11k/QCA6390/hw2.0" 2>/dev/null | head -5 || true
 fi
 echo "firmware files: $(find "$MNT/usr/lib/firmware" -type f | wc -l)"
 
@@ -175,9 +175,9 @@ cp -a "$REPO/system_files/usr/share/alsa/ucm2/." "$MNT/usr/share/alsa/ucm2/"
       echo "--- audio codec/amp modules:"; find "$MNT/usr/lib/modules/$KVER" -iname '*wsa88*' -o -iname '*wcd93*' | head -8
       ;;
     sm8250-xiaomi-thyme)
-      echo "--- thyme UCM2:"; ls "$MNT/usr/share/alsa/ucm2/conf.d/sm8250/" 2>&1 | head
-      echo "--- umi DSP firmware:"; ls "$MNT/usr/lib/firmware/qcom/sm8250/umi/" 2>&1 | head
-      echo "--- cirrus firmware:"; ls "$MNT/usr/lib/firmware/cirrus/" 2>&1 | head -8
+      echo "--- thyme UCM2:"; ls "$MNT/usr/share/alsa/ucm2/conf.d/sm8250/" 2>&1 | head || true
+      echo "--- umi DSP firmware:"; ls "$MNT/usr/lib/firmware/qcom/sm8250/umi/" 2>&1 | head || true
+      echo "--- cirrus firmware:"; ls "$MNT/usr/lib/firmware/cirrus/" 2>&1 | head -8 || true
       echo "--- audio codec/amp modules:"; find "$MNT/usr/lib/modules/$KVER" -iname '*cs35l41*' -o -iname '*wcd93*' | head -8
       ;;
   esac
