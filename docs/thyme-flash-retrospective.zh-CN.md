@@ -21,7 +21,7 @@
 | 系统 | 单系统。Android 用户数据已被 ext4 根分区覆盖，切槽也找不回来 |
 | 根分区 | UUID `6d0d26e0-0195-45b8-ae8c-8758ebf563d8`，`x-systemd.growfs` |
 | 内核 | 仍报告 `7.2.0-rc5-sm8250-modem+`，但 **不是** 容器流水线导出的那份 boot |
-| 当前启动 | 活动槽 B。镜像为 `flashable/thyme-j2s-0a-normal-boot/boot-thyme-j2s-0a-graphical.img` |
+| 当前启动 | 活动槽 B，当时写入的是 `boot-thyme-j2s-0a-graphical.img`。本机这份镜像已于 2026-12-17 删除，现存副本在手机的 `boot_b` |
 | 回读校验 | `boot_b` 前 39,653,376 字节 SHA-256 为 `e104237dfe708a2a57ae13dfc700e75ade9f51c6d531e5eb8e418610788895f1` |
 | 显示 | J2S MP 42 02 **0A**，1080×2340 @ 60 Hz，DSC 切片 540×12。不要按 `oled_panel_id=0B` 选驱动 |
 | A 槽 | 仍是 HyperOS 内核 + TWRP，作为恢复环境。不是第二套 Armada |
@@ -155,7 +155,7 @@ fastboot -s "$SERIAL" reboot recovery
 
 确认 ADB 显示 recovery，且 `ro.boot.slot_suffix=_a`。在 TWRP 里不要点 Wipe。
 
-撤销 B 槽时，对照的是写 v9 **之前** 的整分区备份 `flashable/thyme-recovery-backup/pre-v9-installed-boot_b.img`（本机文件，SHA-256 `4b2466fc3162d7591b3ed811f9e7d38da75fe20d3b2ff83216f54198801211dc`）。那份备份能进用户态，但不是现在这块能亮的屏。原版 v9（`d036cb0d…`）只适合在已确认产品和槽位后，用 `fastboot boot` 临时启动，不要覆盖已经修好的 `boot_b`。
+Mac 上的 boot、rootfs 和分区备份已于 2026-12-17 删除，不能再按旧路径 `fastboot flash`。写 v9 之前那份 `boot_b` 备份的 SHA-256 是 `4b2466fc3162d7591b3ed811f9e7d38da75fe20d3b2ff83216f54198801211dc`，只作记录；它能进用户态，但不是现在这块能亮的屏。现在还在的恢复路径是手机上的 A 槽 TWRP。要再改 B 槽之前，先从手机把当前 `boot_b` 读回来。
 
 回 Android 系统还要另刷当时的 `boot`、`vendor_boot`、`dtbo`，并重新初始化 userdata。那会清掉现在这套 Armada。细节在历史稿第 11 节，确认要放弃当前系统之后再做。
 
@@ -172,10 +172,6 @@ fastboot -s "$SERIAL" reboot recovery
 
 ## 8. 仓库里有什么
 
-Git 里有文档、硬件报告、面板驱动源码、补丁和文本日志。以下文件留在本机，被 `.gitignore` 排除：
+Git 里有文档、硬件报告、面板驱动源码、补丁和文本日志。`*.img`、`*.simg` 仍被 `.gitignore` 排除。验收之后，本机这批约 28 GB 的镜像和分区备份已于 2026-12-17 删除，其中包括发布版 `rootfs.img`、各轮 RAM 测试 boot，以及 `pre-v9-installed-boot_b.img`。
 
-- `flashable/*.img`、`rootfs.img`、`rootfs.simg`（合计约 28 GB）
-- 各轮 RAM 测试镜像和分区备份
-- `modules-*.tar.gz`、KWin 私有库 RPM
-
-哈希写在文档里，用来识别本机文件。哈希相同不代表可以拿去刷另一台手机。
+哈希还留在文档里，用来识别曾经用过的文件。哈希相同不代表可以拿去刷另一台手机，本机也已经没有这些文件可以再刷。

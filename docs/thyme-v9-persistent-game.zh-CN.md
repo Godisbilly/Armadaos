@@ -2,6 +2,8 @@
 
 **仅适用于本次已经能通过 USB SSH 登录 Armada 的 thyme。不是通用全新刷机包。** 原厂 ABL、解锁状态、A 槽 TWRP 和现有 ext4 根分区均保留。不要运行上一级的 `flashable/flash.sh`，不要格式化 userdata，不要写 A 槽或 DTBO。Steam 登录、代理、休眠和通话不作为开机成功条件。
 
+> 2026-12-17：下文提到的本机 `*.img`（含 J2S 0A 修复镜像、原版 v9 和 `pre-v9-installed-boot_b.img`）已从 Mac 删除。不要再执行那些 `fastboot flash` / `fastboot boot` 路径。恢复仍靠手机上的 A 槽 TWRP。
+
 **本机已通过断线普通重启验收。** B 槽现为 [J2S 0A 修复镜像](../flashable/thyme-j2s-0a-normal-boot/boot-thyme-j2s-0a-graphical.img)，不是下述原版 v9。第一次直接启动后，回读 `boot_b` 前 39,653,376 字节的 SHA-256 为 `e104237dfe708a2a57ae13dfc700e75ade9f51c6d531e5eb8e418610788895f1`，用户确认 Steam 画面和触摸正常。随后用户拔掉 USB，在手机上普通重启，再次确认可见、可操作。无需电脑或 fastboot。已安装的设备不要重刷。此结果不覆盖关机冷启动或休眠唤醒。
 
 **修复位置：** 在 DSI 连接建立后的既有面板读回中，仅当驱动已完成准备、读回恰好 1 字节且值为 `0x0C`，才发送匹配的 J2S 0A 固件序列并恢复请求的亮度。已唤醒或读失败时不发该序列。直接启动（`2242ac1c-81a5-4b4b-9616-98ae3f1db3b5`）实测初始化成功，面板从 `0x0C / 0` 到 `0x9C / 1535`，GPIO66 在 3 秒内观测到 179 个上升沿。RAM 对照保持 `0x9C`，未重初始化，用户确认画面和触摸正常。无需重装 Armada、Steam，也没有改引导固件。
@@ -35,7 +37,7 @@
 
 1. 有可用的 fastboot 数据线、足够电量，能通过 SSH 访问现有 rootfs，也能通过 A 槽 TWRP/ADB 恢复。保存当前会话的工作。
 2. 手机 `findmnt -nro UUID /` 必须是 `6d0d26e0-0195-45b8-ae8c-8758ebf563d8`，`systemctl get-default` 是 `graphical.target`，SDDM 和 `armada-session-default.service` 已启用。`dtbo_b` 应仍是本机安装时的空分区，**如果条件变了则停下，不要顺手擦分区**。
-3. Mac 上保留 [刷前分区摘要](../flashable/thyme-recovery-backup/pre-v9-partitions.sha256) 和 `flashable/thyme-recovery-backup/pre-v9-installed-boot_b.img`。后者为从本机读取的完整 192 MiB 分区，SHA-256 `4b2466fc3162d7591b3ed811f9e7d38da75fe20d3b2ff83216f54198801211dc`，不要与安装 Armada 之前备份的 Android boot 混用。
+3. 刷前分区摘要仍在 [pre-v9-partitions.sha256](../flashable/thyme-recovery-backup/pre-v9-partitions.sha256)。当时的整分区备份 `pre-v9-installed-boot_b.img`（SHA-256 `4b2466fc3162d7591b3ed811f9e7d38da75fe20d3b2ff83216f54198801211dc`）已从 Mac 删除，不要再按这个路径刷写。
 
 ## 写入与正常启动
 
@@ -54,4 +56,4 @@
 
 - 有 SSH 就先查 `journalctl -b -u sddm`、`journalctl -kb` 和显示会话。不要因一次黑屏擦 userdata。
 - 无 SSH 或需要立即恢复：进入 bootloader fastboot（必要时使用电源 + 音量下）；核对产品和序列号后执行 `fastboot -s "$SERIAL" set_active a`、`fastboot -s "$SERIAL" reboot recovery`。确认 ADB 显示 recovery、`ro.boot.slot_suffix=_a`。**不要在 TWRP 点 Wipe。**
-- 要撤销 B 槽写入：校验上述完整 boot_b 备份；从 fastboot 执行 `fastboot -s "$SERIAL" flash boot_b flashable/thyme-recovery-backup/pre-v9-installed-boot_b.img`。恢复后可留 A 槽，不需要擦 DTBO 或 `userdata`。KWin 私有库和 `/etc/systemd/user/plasma-kwin_wayland.service.d/90-thyme-kwin-abi.conf` 独立于 boot；若以后升级 KWin，重新检查兼容性后移除本次私有覆盖。
+- 要撤销 B 槽写入：Mac 上的 `pre-v9-installed-boot_b.img` 已删除，不要执行原来的 `fastboot flash boot_b`。仍可 `set_active a` 进 TWRP，不要 Wipe。KWin 私有库和 `/etc/systemd/user/plasma-kwin_wayland.service.d/90-thyme-kwin-abi.conf` 独立于 boot；若以后升级 KWin，重新检查兼容性后移除本次私有覆盖。
