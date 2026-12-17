@@ -1,0 +1,4 @@
+lm A: crc=0x513f8d5d matched steady samples=45
+lm B: crc=0xfd1d98a4 matched steady samples=44
+encoder A: crc=0xecf18c88 matched steady samples=44
+encoder B: crc=0xa87fc4d4 matched steady samples=44

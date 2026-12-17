@@ -1,0 +1,7 @@
+BindReadOnlyPaths=/run/thyme-v9-desktop.conf:/etc/sddm.conf.d/zz-holo-autologin.conf:rbind
+[ 3203.980979] MiWiFi-RA67-srv steamos-manager[39757]: Error: Operation not permitted (os error 1)
+[ 3203.990516] MiWiFi-RA67-srv steamos-manager[39747]: 2026-12-02T16:38:18.191932Z ERROR steamos_manager::daemon::user: Couldn't ping root daemon: org.freedesktop.DBus.Error.NameHasNoOwner: Could not activate remote peer 'com.steampowered.SteamOSManager1': startup job failed
+Starting Wayland user session: "/etc/sddm/wayland-session" "gamescope-session-plus steam"
+https://client-update.akamai.steamstatic.com/steam_client_publicbeta_ubuntu12 HTTP=200 verify=0
+https://store.steampowered.com/ HTTP=200 verify=0
+progress_KB=64080/635891 percent=10.1 range_seconds=90 rate_KBps=78.6 estimated_remaining_min=121

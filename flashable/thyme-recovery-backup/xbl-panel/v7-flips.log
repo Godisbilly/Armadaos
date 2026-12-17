@@ -1,0 +1,52 @@
+power_len=1 power=9c dbv_len=2 dbv=05ff
+CRTC=94 original=97 A=99 B=100
+0 A seq=1236
+1 A seq=1240
+2 A seq=1245
+3 A seq=1250
+4 B seq=1255
+5 B seq=1260
+6 B seq=1265
+7 B seq=1270
+8 A seq=1275
+9 A seq=1280
+10 A seq=1284
+11 A seq=1289
+12 B seq=1294
+13 B seq=1299
+14 B seq=1304
+15 B seq=1309
+16 A seq=1313
+17 A seq=1317
+18 A seq=1322
+19 A seq=1327
+20 B seq=1332
+21 B seq=1337
+22 B seq=1341
+23 B seq=1345
+24 A seq=1350
+25 A seq=1355
+26 A seq=1360
+27 A seq=1365
+28 B seq=1369
+29 B seq=1374
+30 B seq=1379
+31 B seq=1384
+32 A seq=1389
+33 A seq=1394
+34 A seq=1399
+35 A seq=1404
+36 B seq=1409
+37 B seq=1414
+38 B seq=1419
+39 B seq=1424
+40 A seq=1428
+41 A seq=1433
+42 A seq=1437
+43 A seq=1441
+44 B seq=1446
+45 B seq=1451
+46 B seq=1456
+47 B seq=1460
+completed=48 restore target=97 rc=0
+power_len=1 power=9c dbv_len=2 dbv=05ff

@@ -1,0 +1,14 @@
+2a1f6eaa-2659-4c74-a4dd-bc3c01ac6b79
+power_len=1 power=0c dbv_len=2 dbv=0000
+[   39.222192] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-v9: adopted without decoder writes
+[   39.226810] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-v9: diagnostic reads begin
+[   39.227164] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-v9: power/format/brightness read, ID reads begin
+[   39.227314] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake probe-sample: power_len=0 power=00 pixfmt_len=1 pixfmt=07 dbv_len=2 dbv=0000 id=008000
+a2ce650c-4cfa-49be-b733-753d1580a275
+power_len=1 power=9c dbv_len=2 dbv=05ff
+[   39.570937] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-v10: power 0c -> 9c
+[   39.571633] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake probe-sample: power_len=1 power=9c pixfmt_len=1 pixfmt=07 dbv_len=2 dbv=0218 id=008000
+gamescope-wl
+steam
+steamwebhelper
+power_len=1 power=9c dbv_len=2 dbv=05ff

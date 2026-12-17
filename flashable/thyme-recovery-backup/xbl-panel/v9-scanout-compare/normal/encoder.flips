@@ -1,0 +1,34 @@
+CRTC=94 original=97 A=98 B=100
+0 A seq=851
+1 A seq=856
+2 A seq=861
+3 A seq=867
+4 B seq=872
+5 B seq=877
+6 B seq=883
+7 B seq=888
+8 A seq=893
+9 A seq=899
+10 A seq=904
+11 A seq=909
+12 B seq=915
+13 B seq=920
+14 B seq=925
+15 B seq=931
+16 A seq=936
+17 A seq=941
+18 A seq=947
+19 A seq=952
+20 B seq=957
+21 B seq=963
+22 B seq=968
+23 B seq=973
+24 A seq=979
+25 A seq=984
+26 A seq=989
+27 A seq=995
+28 B seq=1000
+29 B seq=1005
+30 B seq=1011
+31 B seq=1016
+completed=32 restore target=97 rc=0

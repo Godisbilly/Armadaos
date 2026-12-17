@@ -1,0 +1,9 @@
+armada@thyme-panel-0a-readback
+../../../../../../bus/mipi-dsi/drivers/panel-j2s-mp-42-02-0a-dsc
+power_len=1 power=0c dbv_len=2 dbv=0000
+1535
+1535
+connected
+On
+DSI PLL(0) lock failed, status=0x00000000
+PLL(0) lock failed

@@ -1,0 +1,6 @@
+mixer:0 ctl:0 width:1080 height:2340 mode: "1080x2340": 60 FB=97, four bars read back
+0
+On
+1535
+DSI PLL(0) lock failed, status=0x00000000
+PLL(0) lock failed

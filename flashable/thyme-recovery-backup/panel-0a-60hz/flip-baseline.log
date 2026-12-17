@@ -1,0 +1,34 @@
+ 185:       1612          0          0          0          0          0          0          0  msm_mdss                   0 Edge      msm
+ 235:          0          0          0          0          0          0          0          0  msm_mdss                  12 Edge      dp_display_isr
+ 260:        379          0          0          0          0          0          0          0  msm_mdss                   4 Edge      dsi_isr
+ 185:       1736          0          0          0          0          0          0          0  msm_mdss                   0 Edge      msm
+ 235:          0          0          0          0          0          0          0          0  msm_mdss                  12 Edge      dp_display_isr
+ 260:        404          0          0          0          0          0          0          0  msm_mdss                   4 Edge      dsi_isr
+CRTC=94 original=97 A=99 B=101
+0 A seq=982
+1 A seq=985
+2 A seq=988
+3 A seq=991
+4 B seq=994
+5 B seq=997
+6 B seq=1000
+7 B seq=1004
+8 A seq=1006
+9 A seq=1009
+10 A seq=1012
+11 A seq=1015
+12 B seq=1018
+13 B seq=1021
+14 B seq=1024
+15 B seq=1027
+16 A seq=1030
+17 A seq=1033
+18 A seq=1036
+19 A seq=1039
+20 B seq=1042
+21 B seq=1045
+22 B seq=1048
+23 B seq=1051
+completed=24 restore target=97 rc=0
+	fb:97 image format:XR24 wxh:1080x2340 cpp[0]:4 cpp[1]:0 cpp[2]:0 cpp[3]:0 
+vblank fps:24 count:72 total:2934ms total_framecount:342

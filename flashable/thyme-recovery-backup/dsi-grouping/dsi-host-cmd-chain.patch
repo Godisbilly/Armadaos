@@ -1,0 +1,79 @@
+diff --git a/drivers/gpu/drm/msm/dsi/dsi_host.c b/drivers/gpu/drm/msm/dsi/dsi_host.c
+index 4998b6b..5f5e8d7 100644
+--- a/drivers/gpu/drm/msm/dsi/dsi_host.c
++++ b/drivers/gpu/drm/msm/dsi/dsi_host.c
+@@ -159,6 +159,7 @@ struct msm_dsi_host {
+ 	dma_addr_t tx_buf_paddr;
+ 
+ 	int tx_size;
++	int cmd_chain_len; /* bytes already staged for a chained cmd burst */
+ 
+ 	u8 *rx_buf;
+ 
+@@ -1398,10 +1399,13 @@ static int dsi_cmd_dma_add(struct msm_dsi_host *msm_host,
+ 	}
+ 
+ 	/* MSM specific command format in memory */
++	data += msm_host->cmd_chain_len;
+ 	data[0] = packet.header[1];
+ 	data[1] = packet.header[2];
+ 	data[2] = packet.header[0];
+-	data[3] = BIT(7); /* Last packet */
++	data[3] = 0;
++	if (!(msg->flags & MIPI_DSI_MSG_CHAIN))
++		data[3] |= BIT(7); /* Last packet */
+ 	if (mipi_dsi_packet_format_is_long(msg->type))
+ 		data[3] |= BIT(6);
+ 	if (msg->rx_buf && msg->rx_len)
+@@ -1583,6 +1587,23 @@ static int dsi_cmds2buf_tx(struct msm_dsi_host *msm_host,
+ 		return len;
+ 	}
+ 
++	msm_host->cmd_chain_len += len;
++
++	/*
++	 * Chained record: stage the packet but do not kick the DMA
++	 * engine yet. The final record of the group (no CHAIN flag)
++	 * transfers everything staged so far in one burst.
++	 */
++	if (msg->flags & MIPI_DSI_MSG_CHAIN) {
++		if (msm_host->cmd_chain_len > msm_host->tx_size) {
++			pr_err("%s: chained cmd burst too big: %d\n",
++				__func__, msm_host->cmd_chain_len);
++			msm_host->cmd_chain_len = 0;
++			return -EINVAL;
++		}
++		return len;
++	}
++
+ 	/*
+ 	 * for video mode, do not send cmds more than
+ 	 * one pixel line, since it only transmit it
+@@ -1599,7 +1620,8 @@ static int dsi_cmds2buf_tx(struct msm_dsi_host *msm_host,
+ 		return -EINVAL;
+ 	}
+ 
+-	ret = dsi_cmd_dma_tx(msm_host, len);
++	ret = dsi_cmd_dma_tx(msm_host, msm_host->cmd_chain_len);
++	msm_host->cmd_chain_len = 0;
+ 	if (ret < 0) {
+ 		pr_err("%s: cmd dma tx failed, type=0x%x, data0=0x%x, len=%d, ret=%d\n",
+ 			__func__, msg->type, (*(u8 *)(msg->tx_buf)), len, ret);
+diff --git a/include/drm/drm_mipi_dsi.h b/include/drm/drm_mipi_dsi.h
+index 39e0ee2..819f7b5 100644
+--- a/include/drm/drm_mipi_dsi.h
++++ b/include/drm/drm_mipi_dsi.h
+@@ -20,6 +20,13 @@ struct drm_dsc_picture_parameter_set;
+ #define MIPI_DSI_MSG_REQ_ACK	BIT(0)
+ /* use Low Power Mode to transmit message */
+ #define MIPI_DSI_MSG_USE_LPM	BIT(1)
++/*
++ * Chain this message with the following one into a single command-DMA
++ * burst. All records of a group except the final one carry this flag;
++ * the final record omits it and triggers the actual transfer.
++ * msm dsi host only; matches downstream last_command=0 grouping.
++ */
++#define MIPI_DSI_MSG_CHAIN	BIT(3)
+ 
+ /**
+  * struct mipi_dsi_msg - read/write DSI buffer

@@ -1,0 +1,225 @@
+================================================================================
+ Xiaomi Mi 10S (thyme) 硬件信息报告
+================================================================================
+采集时间   : 2026-12-02
+采集环境   : TWRP 3.7.0_12-Mi10S_v7.9_A13 (root) + adb shell
+设备状态   : bootloader unlocked (verifiedbootstate=orange), current-slot=a, A/B 双槽
+用途       : ArmadaOS (mainline SM8250 / 7.2.0-rc5) 移植与刷写核对
+
+--------------------------------------------------------------------------------
+1. 设备标识
+--------------------------------------------------------------------------------
+市场型号            Xiaomi Mi 10S (M2102J2SC)
+codename / device   thyme
+product / model     thyme / Mi 10S
+USB 序列号          5e201ea2        (fastboot / ro.serialno)
+SoC 序列号          1585712696 = 0x5E840E38
+UFS 序列号          67BXB3D1EY      (UFS VPD page 80)
+DT model            Qualcomm Technologies, Inc. xiaomi thyme
+DT compatible       qcom,kona-mtp qcom,kona qcom,mtp
+hwc / hwlevel       CN / MP
+hwversion           A.9.0
+
+--------------------------------------------------------------------------------
+2. SoC / 主板（Armada DTB 匹配重点）
+--------------------------------------------------------------------------------
+SoC                 Qualcomm SM8250（骁龙 870 / SM8250-AC）
+soc_id              356 = 0x164           <-- Armada DTB qcom,msm-id 低 32 位
+revision            2.1                   <-- Armada DTB msm-id 高 32 位 (0x20001)
+hw_platform         THYME, hw_plat = 45 = 0x2d  <-- Armada DTB board-id
+chip_name / family  SM8250 / Snapdragon
+chip_family         0x5d
+foundry_id          1 (TSMC)，7nm 工艺
+raw_id / raw_ver    195 (0xC3) / 2
+PMIC model          65566 (0x1001E)，die revision 196608 (0x30000)
+PMIC 组             PM8150 / PM8150B / PM8150L（SPMI: c440000.qcom,spmi）
+XBL / Boot Image    00:BOOT.XF.3.2-00304-SM8250-2 (Soc8250LAA)
+TZ                  01:TZ.XF.5.8-00226 (DARAANAAA)
+ramoops             0xB0000000 + 4M
+
+Armada DTB 兼容核对（来自 ArmadaOS docs）：
+  qcom,msm-id  = <0x164 0x20001>  -> soc_id 356 / rev 2.1   [匹配]
+  board-id     = <0x2d 0>         -> hw_plat 45 (THYME)     [匹配]
+
+--------------------------------------------------------------------------------
+3. CPU
+--------------------------------------------------------------------------------
+架构                AArch64, ARMv8.2-A
+核心                8 核 big.LITTLE
+  CPU4-7 (big)      4 × ARM Cortex-A77   (implementer 0x41, part 0xd0d)
+  CPU0-3 (little)   4 × Kryo 585 Silver / Cortex-A55 (implementer 0x51, part 0x805)
+BogoMIPS            38.40
+Features            fp asimd evtstrm aes pmull sha1 sha2 crc32 atomics fphp
+                    asimdhp cpuid asimdrdm lrcpc dcpop asimddp
+
+--------------------------------------------------------------------------------
+4. 内存
+--------------------------------------------------------------------------------
+MemTotal            7,699,700 kB（约 7.34 GiB 可用）
+物理容量            8 GB
+类型                LPDDR5（规格值；recovery 下无 DDR 类型 sysfs，未直接读取）
+
+--------------------------------------------------------------------------------
+5. 存储（UFS）
+--------------------------------------------------------------------------------
+控制器              1d84000.ufshc（UFS host）
+型号                THGJFCT0T44BAKLB（Kioxia / Toshiba）
+vendor / rev        TOSHIBA / 0100
+UFS spec version    0x0300（内核描述符报告，UFS 3.0 语义）
+UFS features        0x31
+manufacturer_id     0x0198（Kioxia）
+生产日期            0x1219
+LUN 数              6（sda..sdf）
+容量                245,121,024 sectors × 512 = 125,501,964,288 B ≈ 116.9 GiB（128 GB 版）
+健康                eol_info=0x01（正常）
+                    life_time_estimation_a=0x04（约 30-40%）
+                    life_time_estimation_b=0x01（约 0-10%）
+文件系统            /data = f2fs（HyperOS）
+                    Armada 根分区 = ext4（写在 userdata）
+
+关键分区（by-name 共 125 个；size 单位 byte）：
+  boot_a / boot_b              201,326,592 (192 MiB)   sde12 / sde37
+  vendor_boot_a / _b           100,663,296 (96 MiB)    sde25 / sde49
+  dtbo_a / dtbo_b               33,554,432 (32 MiB)    sde18 / sde43
+  super                      9,126,805,504 (8.5 GiB)   sda30
+  userdata                 114,093,436,928 (106.3 GiB) sda35
+  metadata                      16,777,216 (16 MiB)    sda18
+  misc                           4,194,304 (4 MiB)     sda11
+  persist                       67,108,864 (64 MiB)    sda22
+  frp                              524,288 (512 KiB)   sda9
+  xbl_a / xbl_b                  8,388,608 (8 MiB)     sdb1 / sdc1
+  abl_a / abl_b                  2,097,152 (2 MiB)     sde9 / sde34
+  modem_a / modem_b            469,762,048 (448 MiB)   sde5 / sde30
+  vbmeta_a / _b                    131,072 (128 KiB)   sde17 / sde42
+  vbmeta_system_a / _b             131,072 (128 KiB)   sda31 / sda32
+
+逻辑分区（dm）：
+  odm_a=dm-0, product_a=dm-1, system_a=dm-2, system_ext_a=dm-3,
+  vendor_a=dm-4, mi_ext_a=dm-5, userdata=dm-6
+
+--------------------------------------------------------------------------------
+6. 屏幕 / 面板
+--------------------------------------------------------------------------------
+面板驱动名          mdss_dsi_j2s_mp_42_02_0a_dsc_cmd
+EDID 面板名         "xiaomi 42 02"
+分辨率              1080 × 2340
+DSI modes           1080x2340x60x90944cmd, 1080x2340x90x90935cmd（60 / 90 Hz）
+显示通路            DRM card0-DSI-1（DSC, command mode）
+OLED PMIC           panel_info=0A / ro.boot.oled_panel_id=0B
+尺寸                6.67" AMOLED（CSOT MP42020B，Armada 文档标注）
+当前动态帧率        dynamic_fps=60
+
+--------------------------------------------------------------------------------
+7. 触摸 / 指纹 / 输入 / 触感
+--------------------------------------------------------------------------------
+触摸                fts（FocalTech / ST FTS），i2c 3-0049，输入设备 Name="fts"
+备用触摸 IC         gt9889（Goodix），i2c 3-005d
+指纹                Goodix（uinput-goodix）
+按键                gpio-keys, qpnp_pon
+触感马达            aw8697_haptic，i2c 2-005a
+注：Armada 使用内核态 ST FTS（CONFIG_TOUCHSCREEN_ST_FTS），输入设备名为 fts。
+
+--------------------------------------------------------------------------------
+8. 传感器
+--------------------------------------------------------------------------------
+PMIC VADC           iio device0/1/2 = pm8150 / pm8150b / pm8150l vadc@3100
+iio device3         "distance"（距离 / ToF）
+其他传感器          加速度/陀螺/光线/霍尔由 SSC DSP 管理，recovery 下不可枚举；
+                    系统内可用 dumpsys sensorservice 查看
+
+--------------------------------------------------------------------------------
+9. 相机
+--------------------------------------------------------------------------------
+CCI 总线            CCI0 = ac4f000.qcom,cci，CCI1 = ac50000.qcom,cci
+节点                cam-sensor@0..4（5 路），actuator@0/1/3，eeprom@0..4，ois@1
+主摄                Samsung ISOCELL HMX（108MP）
+                    （vendor camera 配置中 15 处 HMX）
+Armada 内核树支持   S5KHMX / S5K3T2 / OV13B10
+CAMCPAS             ac40000.qcom,cam-cpas
+CAMCC               ad00000.qcom,camcc
+注：TWRP 下无法枚举具体 sensor 型号，以上来自 vendor 配置与 Armada 内核树。
+
+--------------------------------------------------------------------------------
+10. 音频
+--------------------------------------------------------------------------------
+功放                2 × Cirrus Logic CS35L41（i2c 1-0040 / 1-0042）
+Codec               WCD938x
+Armada 声卡名       XIAOMI-UMI-WCD9380-CS35L41-VA-DMIC
+SLIMbus             3ac0000.slim
+
+--------------------------------------------------------------------------------
+11. 无线 / 基带 / NFC
+--------------------------------------------------------------------------------
+Wi-Fi / BT 芯片     Qualcomm QCA6390（3ac0000.slim:qca6390）
+  Wi-Fi             PCIe ath11k hw2.0（Wi-Fi 6）
+  蓝牙              uart6 hci_qca（BT 5.1）
+基带                SDX55（ro.baseband=mdm / ro.boot.baseband=mdm，MHI）
+NFC                 NXP nq-nci（i2c 0-0028）
+IPA                 1e00000.qcom,ipa（ipa_smmu_wlan）
+
+--------------------------------------------------------------------------------
+12. 电源 / 充电 / 电池
+--------------------------------------------------------------------------------
+电池类型            Li-poly
+设计容量            4,780,000 µAh（4780 mAh）
+当前满充            4,836,000 µAh（4836 mAh）
+循环次数            43
+健康                Good
+温度                34.0 °C
+电压                4.399 V
+电量                100%
+充电泵              bq2597x（i2c 4-0066）
+无线充              IDT P9415（i2c 5-003b）、ln8282（5-0055）、rx1619（5-0061 / 5-0067）
+USB                 dwc3 a600000，Type-C；power_supply: pc_port / usb
+Armada 充电          SMB2（CONFIG_CHARGER_QCOM_SMB2）
+
+--------------------------------------------------------------------------------
+13. 系统 / 固件 / 内核
+--------------------------------------------------------------------------------
+ROM                 HyperOS V816.0.4.0.TGACNXM（OS1.0.4.0），Android 13（SDK 33）
+vendor fingerprint  Xiaomi/thyme/thyme:13/RKQ1.211001.001/V816.0.4.0.TGACNXM
+vendor 安全补丁     2024-04-01
+Android 内核        Linux 4.19.157-perf-g92c089fc2d37
+                    #1 SMP PREEMPT Wed Jun 5 14:47:35 UTC 2024，aarch64，clang 10.0.7
+Armada 目标内核     Linux 7.2.0-rc5-sm8250-modem+
+                    (armada@thyme-builder, gcc 13.3.0)
+引导状态            unlocked / orange，2 slots，current-slot=a
+recovery 分区       不存在（A/B + vendor_boot 架构）
+当前 boot_a         TWRP 3.7.0_12-Mi10S_v7.9_A13（HyperOS 内核 + TWRP ramdisk）
+当前 vendor_boot_a / dtbo_a   xiaomi.eu V816.0.4.0
+ABL                 小米原厂签名 ELF（证书 2024-06-05）
+                    SHA256 3752087dab11a58ac569a9e42458f662b4a5a1912f5f710a65e667778cda6ebe
+                    （与仓库 abl/abl_signed-SM8250.elf 的 76cee62a... 不同）
+
+--------------------------------------------------------------------------------
+14. Armada 刷写核对结论
+--------------------------------------------------------------------------------
+[OK] DTB 匹配：msm-id <0x164 0x20001> = soc_id 356 / rev 2.1
+[OK] board-id <0x2d 0> = hw_plat 45 (THYME)
+[OK] bootimg 几何：header v1 / pagesize 2048 / kernel+tags 0x10000000
+[OK] boot 分区 192 MiB；boot_b.img = 80,893,952 B (77.1 MiB)，可容纳
+[OK] boot 内核 7.2.0-rc5-sm8250-modem+ = rootfs /usr/lib/modules/7.2.0-rc5-sm8250-modem+
+[OK] 产物 SHA256 与 SHA256SUMS 全部匹配
+[OK] userdata 106.3 GiB；rootfs.img ext4 14.83 GB，UUID 6d0d26e0-0195-45b8-ae8c-8758ebf563d8
+[注意] 保留原厂 ABL，不要刷入 abl/abl_signed-*.elf
+[注意] 刷写脚本会 erase dtbo_a / dtbo_b（与文档表格"不擦 dtbo"矛盾）；
+       回退 Android 时需重刷 dtbo
+
+--------------------------------------------------------------------------------
+15. 采集限制
+--------------------------------------------------------------------------------
+- DDR 类型、部分传感器/相机具体型号无 sysfs 暴露，标注为规格值。
+- IMEI 未采集（需系统内权限）。
+- 本报告在 TWRP 环境采集，Android framework 相关信息
+  （dumpsys battery/display/sensorservice）缺失。
+
+采集命令参考（adb / TWRP）：
+  getprop; cat /proc/cpuinfo /proc/meminfo /proc/cmdline /proc/device-tree/model
+  cat /sys/devices/soc0/{soc_id,machine,revision,foundry_id,pmic_model,chip_family,...}
+  cat /sys/block/sda/device/{model,vendor,rev}; cat /proc/partitions
+  cat /sys/devices/platform/soc/1d84000.ufshc/device_descriptor/*
+  cat /sys/devices/platform/soc/1d84000.ufshc/health_descriptor/*
+  cat /sys/class/drm/card0-DSI-1/{panel_info,modes,edid}
+  cat /sys/class/power_supply/battery/uevent
+  cat /proc/bus/input/devices; ls /sys/bus/i2c/devices/*/name
+================================================================================

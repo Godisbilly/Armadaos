@@ -1,0 +1,11 @@
+[    1.067468] mi-dsi-panel:[dsi_panel_parse_mi_config:436] mi feature enabled
+[    1.067471] mi-dsi-panel:[dsi_panel_parse_mi_config:458] mi vi_setting_enabled = 1
+[    1.067473] mi-dsi-panel:[dsi_panel_parse_mi_config:467] mi dynamic_elvss_enabled = 1
+[    1.067476] mi-dsi-panel:[dsi_panel_parse_mi_config:480] fod dimlayer enabled.
+[    1.067520] mi-dsi-panel:[dsi_panel_parse_mi_config:785] mi,elvss_dimming_check_enable not defined
+[    1.072750] [drm] cont_splash enabled in 1 of 1 display(s)
+[    2.662276] mi-dsi-panel:[dsi_panel_esd_irq_ctrl_locked:947] primary panel esd irq is enable
+lrwxrwxrwx 1 root root 17 1969-12-31 19:00 /d -> /sys/kernel/debug
+msm_drm.dsi_display0=qcom,mdss_dsi_j2s_mp_42_02_0a_dsc_cmd:
+androidboot.oled_panel_id=0B
+androidboot.oled_pmic_id=0A

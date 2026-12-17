@@ -20,6 +20,9 @@
 > 可能导致设备变砖、分区损坏或数据丢失。**请先备份数据。**操作前请阅读
 > [刷写至小米平板 6S Pro](docs/flashing-xiaomi-sheng.md) /
 > [刷写至小米 10S](docs/flashing-xiaomi-thyme.md)。
+> 小米 10S 的实机结论和踩坑见
+> [实机复盘](docs/thyme-flash-retrospective.zh-CN.md)：
+> 发布版 `flash.sh` 不是那台已经刷好的手机的操作步骤。
 
 ## 关于本构建
 
@@ -32,11 +35,12 @@
 
 | 组件 | 状态 |
 |---|---|
-| 启动(原厂 ABL、`boot_a/b.img`、**header-v1**/pagesize 2048、kernel/tags `0x10000000`) | 🔶 几何来自本机已验证的测试镜像,待整机验证 |
-| 触摸屏(ST FTS,内核态输入设备,固件在 IC flash) | ✅ 本机 Ubuntu chroot 已验证 |
-| 音频(WCD938x + 2× CS35L41,声卡 `XIAOMI-UMI-WCD9380-CS35L41-VA-DMIC`) | ✅ UCM2 取自本机已验证配置 |
-| WiFi/BT(QCA6390:PCIe ath11k + uart6 hci_qca,固件已内置) | 🔶 待整机验证 |
-| USB gadget RNDIS 网络(sshd)/ steam-now / SELinux permissive | ✅ 与 sheng 同链路 |
+| 启动(原厂 ABL、只写 B 槽、header-v1 / pagesize 2048) | ✅ 本机普通重启已进 Steam。发布版 `boot_b.img` 不能直接当日用包；完全关机冷启动未验收 |
+| 显示(J2S MP 42 02 0A，1080×2340 @ 60 Hz) | ✅ 拔线普通重启后内屏可见。修复还没进内核构建流水线 |
+| 触摸屏(ST FTS,内核态输入设备,固件在 IC flash) | ✅ 游戏模式已确认 |
+| 音频(WCD938x + 2× CS35L41,声卡 `XIAOMI-UMI-WCD9380-CS35L41-VA-DMIC`) | ✅ 内置麦克风录音与外放已确认；听筒和通话未验收 |
+| WiFi/BT(QCA6390:PCIe ath11k + uart6 hci_qca,固件已内置) | ✅ 本机无线已连外网；蓝牙配对未单独验收 |
+| USB 网络 / sshd / steam-now / SELinux permissive | ✅ Mac 上要用 ECM，不是 RNDIS；SSH 走 IPv6 链路本地地址 |
 | 蜂窝(SDX55/MHI,内核已开)/ 相机(驱动在树)/ 指纹 | ❌ 用户态未集成 |
 
 已知限制:Steam 客户端更新与游戏下载需要可用的代理/网络访问 Valve CDN
@@ -116,7 +120,10 @@ $ fastboot flash userdata rootfs.img
 $ fastboot reboot
 ```
 
-thyme(A/B 双槽都刷,槽位无关):
+thyme 的导出脚本会把同一份 boot 写进 A/B 双槽并擦除 `userdata`。
+**这不是本机验收过的日用路径。** 已经刷好的小米 10S 只保留了 B 槽修复镜像和 A 槽 TWRP，
+再跑这组命令会破坏恢复环境和现有根分区。过程与禁止事项见
+[实机复盘](docs/thyme-flash-retrospective.zh-CN.md)。
 
 ```console
 $ fastboot flash boot_a boot_b.img
@@ -130,6 +137,7 @@ $ fastboot reboot
 完整流程与故障排查见
 [docs/flashing-xiaomi-sheng.md](docs/flashing-xiaomi-sheng.md) /
 [docs/flashing-xiaomi-thyme.md](docs/flashing-xiaomi-thyme.md)。
+小米 10S 请先读 [实机复盘](docs/thyme-flash-retrospective.zh-CN.md)。
 
 ## 开发
 

@@ -1,0 +1,2058 @@
+MSDOS5.0
+NO NAME    FAT12   3
+|8N$}$
+r9&8-t
+at2Nt	
+BOOTMGR    
+Remove disks or other media.
+Disk error
+Press any key to restart
+LOGFS      
+UEFILOG4TXT 
+UEFILOG3TXT 
+UEFILOG2TXT 
+UEFILOG1TXT 
+UEFILOG0TXT 
+EFILOG0TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+EFILOG4TXT 
+EFILOG3TXT 
+EFILOG2TXT 
+EFILOG1TXT 
+EFILOG0TXT 
+_hash_seg_auth_timestamp
+D -       820 - bl_sec_segs_hash_verify_timestamp
+D -        35 - pbl_populate_shared_data_and_exit_timestamp
+S -     75468 - PBL, End
+B -     89426 - SBL1, Start
+B -    196542 - SBL1 BUILD @ 14:08:39 on Jun  5 2024
+B -    200690 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+D -     10583 - sbl1_hw_init
+D -        31 - boot_flash_init
+B -    266600 - UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+B -    268339 - UFS Boot LUN: 1
+D -      5429 - Auth Metadata
+D -     75549 - sbl1_xblconfig_init
+D -         0 - boot_config_data_table_default_init
+B -    293471 - Using default CDT
+D -      4727 - boot_config_data_table_init
+B -    301279 - CDT Version:3,Platform ID:35,Major ID:1,Minor ID:0,Subtype:0
+D -     17324 - sbl1_hw_platform_pre_ddr
+D -         0 - devcfg init
+B -    331596 - gpio6 ADC = 0,gpio6_data = 0
+B -    331626 - gpio6 npercent = 0
+B -    335805 - platform id is not found in the table
+B -    341264 - PM: PM 0=0x8000028000000001:0x0 
+B -    344101 - PM: PM 1=0x8000018000000040:0x0 
+B -    348554 - PM: PM 2=0x8000018000000020:0x0 
+B -    353037 - PM: PM 4=0x8000018000000020:0x0 
+B -    357490 - PM: PM 5=0x8000018000000040:0x0 
+B -    361943 - PM: HARD RESET by PS_HOLD
+B -    369538 - PM: PMA_2 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    370209 - PM: PMA_3 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    476684 - PM: SET_VAL:Skip
+B -    477264 - PM: PSI: b0x00_v0x53
+B -    484065 - PM: Device Init # SPMI Transn: 5436
+B -    503585 - gpio6 ADC = 838040,gpio6_data = 223
+B -    503616 - gpio6 npercent = 29387
+B -    508435 - Product name is thyme
+B -    512095 - PM: read Platform type 0x2d
+B -    515724 - PM: Driver Init # SPMI Transn: 726
+B -    520421 - gpio6 ADC = 837781,gpio6_data = 223
+B -    524264 - gpio6 npercent = 29387
+B -    529083 - Product name is thyme
+B -    537227 - PM: battery Id: 102589
+B -    538172 - gpio6 ADC = 837910,gpio6_data = 223
+B -    540795 - gpio6 npercent = 29387
+B -    545645 - Product name is thyme
+B -    550128 - gpio6 ADC = 837846,gpio6_data = 223
+B -    552782 - gpio6 npercent = 29387
+B -    557601 - Product name is thyme
+B -    561383 - PM: APSD result: 255
+B -    564768 - PM: APSD in progress
+B -    568947 - gpio6 ADC = 837975,gpio6_data = 223
+B -    571570 - gpio6 npercent = 29387
+B -    576389 - Product name is thyme
+B -    580201 - PM: Vbatt:4384;Ibatt:291
+B -    584014 - PM: CHG Init # SPMI Transn: 85
+D -    264923 - pmic XBL init
+D -     27541 - vsense_railway_cpr init
+D -    300639 - sbl1_hw_pre_ddr_init
+D -         0 - boot_dload_handle_forced_dload_timeout
+B -    626226 - sbl1_ddr_set_params
+B -    631228 - sbl1_ddr_set_params(): platform:35, load ddr trainging data
+D -      1556 - sbl1_load_ddr_training_data
+D -     15677 - sbl1_ddr_set_params
+B -    662704 - eCDT MRR - Data Starting Address: 0x09066D00
+B -    662795 - Mi MRR 0x05 = 0xff
+B -    668407 - Mi MRR 0x06 = 0x06
+B -    671640 - Mi MRR 0x07 = 0x00
+B -    675026 - Mi MRR 0x31 = 0xbb
+B -    678320 - ddr serial number: f021bb5793080080
+B -    682773 - DSF version = 156.8.18
+B -    685975 - Manufacturer ID = ff, Device Type = 8
+B -    689574 - Rank 0 size = 4096 MB, Rank 1 size = 4096 MB
+D -     48922 - sbl1_ddr_init
+D -         0 - boot_pre_ddi_entry
+B -    702781 - do_ddr_training, Start
+B -    706959 - DDR Training Failed Times = 0
+B -    736056 - DDR: Start of DDR Training Restore
+B -    745481 - Frequency = 1805 MHz
+B -    745481 - DDR: End of DDR Training Restore
+D -     43005 - do_ddr_training, Delta
+B -    753716 - magic str match
+B -    756918 - gsort_version:offset:8.val:0x1
+B -    759877 - trigger bit map is null
+D -     61396 - sbl1_do_ddr_training
+B -    768020 - magic str match
+B -    771253 - gsort_version:offset:8.val:0x1
+B -    774212 - trigger bit map is null
+D -     10645 - sbl1_do_ddr_gsort
+D -        30 - sbl1_hand_control_to_devprog_ddr
+D -      1007 - boot_ddi_entry
+B -    789767 - Pimem init cmd, entry
+D -     10736 - Pimem init cmd, exit
+D -     13908 - sbl1_post_ddr_init
+D -         0 - sbl1_hw_init_secondary
+B -    810812 - ADC done - mv: 837910, percent: 29286
+B -    813587 - Product name is thyme
+D -      8510 - sbl1_hw_reset_platform_type
+B -    822768 - ADC done - mv: 648724, percent: 22674
+B -    826001 - HW version is MP
+D -      8936 - sbl1_hw_reset_platform_version
+B -    834114 - APDP Image Load, Start
+D -      4179 - APDP Image Loaded, Delta - (0 Bytes)
+D -         0 - boot_dload_dump_security_regions
+B -    846710 - usb: UFS Serial - 5e201ea2
+B -   1464640 - usb: chgr -  CDP_CHARGER
+B -   1465098 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+B -   1674084 - usb: usb_dp_toggled_for_cdp , 0xc8
+D -    827465 - boot_dload_check
+D -         0 - boot_cache_set_memory_barrier
+D -         0 - boot_smem_debug_init
+D -       366 - boot_smem_init
+D -         0 - boot_smem_alloc_for_minidump
+B -   1692353 - PM: SMEM Chgr Info Write Success
+D -      4117 - boot_smem_store_pon_status
+D -         0 - boot_smem_store_ddr_status
+D -        30 - sbl1_hw_platform_smem
+D -        61 - boot_ddr_share_data_to_aop
+D -       549 - boot_clock_init_rpm
+D -         0 - boot_vsense_copy_to_smem
+D -         0 - boot_share_flash_data
+D -        30 - boot_populate_ram_partition_table
+D -        61 - boot_populate_ddr_details_shared_table
+D -         0 - sbl1_tlmm_init
+D -         0 - sbl1_efs_handle_cookies
+D -         0 - boot_apt_test
+B -   1742983 - OEM_MISC Image Load, Start
+D -      2562 - OEM_MISC Image Loaded, Delta - (0 Bytes)
+B -   1749602 - QTI_MISC Image Load, Start
+D -      5063 - QTI_MISC Image Loaded, Delta - (0 Bytes)
+B -   1766407 - PM: PM Total Mem Allocated: 3312 
+D -      7839 - sbl1_pm_aop_pre_init_wrapper
+B -   1770982 - AOP Image Load, Start
+D -      5155 - Auth Metadata
+D -      1922 - Segments hash check
+D -     15311 - AOP Image Loaded, Delta - (198280 Bytes)
+B -   1789587 - QSEE Dev Config Image Load, Start
+D -      5094 - Auth Metadata
+D -       610 - Segments hash check
+D -     13634 - QSEE Dev Config Image Loaded, Delta - (45556 Bytes)
+B -   1812249 - QSEE Image Load, Start
+D -      8448 - Auth Metadata
+D -     20221 - Segments hash check
+D -     67710 - QSEE Image Loaded, Delta - (3141629 Bytes)
+D -       183 - sbl1_hw_play_vibr
+B -   1888804 - SEC Image Load, Start
+D -      5002 - Auth Metadata
+D -       244 - Segments hash check
+D -     11254 - SEC Image Loaded, Delta - (7560 Bytes)
+B -   1903535 - CPUCPFW Image Load, Start
+D -      4850 - CPUCPFW Image Loaded, Delta - (0 Bytes)
+B -   1912228 - QHEE Image Load, Start
+D -      5124 - Auth Metadata
+D -      2958 - Segments hash check
+D -     14945 - QHEE Image Loaded, Delta - (440120 Bytes)
+B -   1930467 - OEM_HYP Image Load, Start
+D -      5276 - OEM_HYP Image Loaded, Delta - (0 Bytes)
+B -   1939586 - STI Image Load, Start
+D -      5094 - STI Image Loaded, Delta - (0 Bytes)
+B -   1948706 - APPSBL Image Load, Start
+D -      5063 - Auth Metadata
+D -     13237 - Segments hash check
+D -     25498 - APPSBL Image Loaded, Delta - (2555904 Bytes)
+D -         0 - sbl1_appsbl_arch_determination
+B -   1983537 - SBL1, End
+D -   1897923 - SBL1, Delta
+S - Flash Throughput, 259000 KB/s  (6491695 Bytes,  25022 us)
+S - DDR Frequency, 1555 MHz
+UEFI Start     [ 2209]
+ - 0x09FC01000 [ 2212] Sec.efi
+ASLR        : ON
+DEP         : ON (RTB)
+Timer Delta : +1 mS
+RAM Entry 0 : Base 0x080000000  Size 0x03BB00000
+RAM Entry 1 : Base 0x180000000  Size 0x100000000
+RAM Entry 2 : Base 0x0C0000000  Size 0x0C0000000
+Total RAM   : 0x1FBB00000
+UEFI Ver    : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Build Info  : 64b Jun  5 2024 14:09:11
+Boot Device : UFS
+PROD Mode   : TRUE
+Retail      : TRUE
+PM0: 30, PM1: 32, PM2: 39, PM3: 33, PM4: 42, PM5: 36, 
+UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+UFS Boot LUN: 1
+HW Wdog Setting from PCD : Disabled
+DisplayDxe: K11A PlatformClientInitFunc done!
+DispalyDxe: id1: 0, id2: 1, GetPanelId: lcd id = 0x4
+DispalyDxe: GetOledPmicId: oled pmic id = 0x2
+DispalyDxe: Set boot service variable <DisplayOledPanelId> = androidboot.oled_panel_id=0B
+DispalyDxe: Set boot service variable <DisplayOledPmicId> = androidboot.oled_pmic_id=0A
+J2 DSI panel id:0x40
+DisplayDxe: J2S MP 42 02 0a amoled dsc cmd
+DisplayDxe: Resolution 1080x2340 (1 intf)
+Overriding PIL cfg by caller
+pil-SPSS failed to validate firmware metadata return Device Error
+pil-SPSS Failed to validate metadata
+SPSSDxe:: SPSSDxe_LoadSPSS ProcessPilImageExt = Load Error 
+Read Dsi White Color Coordinate Register: 01 F4 03 00 00 03 01 05 
+Read White Color Coordinate: 01 F4 03 00 00 03 01 05 
+DispalyDxe: Set boot service variable <DisplayOledPanelWp> = androidboot.oled_wp=01f4030000030105
+[VibratorDxe]: VibratorEntryPoint enter
+2, 2, 2, 2, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102437 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102437 
+2, PmicDxe:: PmicSchgSetChargerDefaultSetting Setting ICL = 500 mA 
+2, PmicDxe:: PmicSchgInitialChargerCheckup APSD done status: 1, Port Type = 2 
+2, PmicDxe:: PmicSchgInitialChargerCheckup Setting ICL = 1500 mA (port type = 2)
+2, 2, QcomChargerDxe:: ChargerPlatform_Init Enabled WDOG.
+UsbConfigLibOpenProtocols: PMI version (0x20)
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 0, mode 0
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 1, mode 0
+UsbConfigPortsQueryConnectionChange: usbport->connectstate: ATT
+2, APC1 IDDQ WC 0 , L2:0, CPU[0]:175, CPU[1]:175, CPU[2]:175, CPU[3]:175
+ APC1 Total 700
+LoadSys  TIME 0ms
+tsens  TIME 2ms
+scm  TIME 3ms
+Load CPU 0 Slp: 0x61, Int: 0x1F
+Load CPU 1 Slp: 0xE0, Int: 0xFFFFFF65
+Load CPU 2 Slp: 0xC1, Int: 0xFFFFFEEA
+Load CPU 3 Slp: 0x107, Int: 0xFFFFFFB1
+Load GPU 0 Slp: 0xB7, Int: 0x145 adc_min:0x1BB adc_max:0x182
+Load NPU 0 Slp: 0x2A, Int: 0x44
+LmhIsenseInit Pre CPU  TIME 0ms
+GLD IDDQ WC 0
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post CPU  TIME 0ms
+GPU IDDQ 33
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post GPU  TIME 1ms
+Entering in func1 of NPU  TIME 1ms
+NPU IDDQ 40
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post NPU  TIME 2ms
+isense  TIME 6ms
+ISENSE TOTAL TIME 6ms
+Disp init wait [ 2930] 
+Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+-----------------------------
+Platform Init  [ 3207] BDS
+INFO: UEFI NV tables are enabled as VOLATILE!
+UEFI Ver   : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Platform           : J2S
+Chip Name          : SM8250
+Chip Ver           : 2.1
+Chip Serial Number : 0x5E840E38
+Silver cluster Core 0 Freq: 1516 MHz
+-----------------------------
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102466 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102466 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+QcomChargerDxe:: ds_status is 00,00,08,03,02,00,00,00
+Ready to write 0x33 to maxim IC!
+RomID = 9F,51,39,14,13,F0,04,20
+crc_low_first = 20
+QcomChargerDxe:: ds_romid is 9F,51,39,14,13,F0,04,20
+QcomChargerDxe:: ds_page0 is FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF
+QcomChargerDxe:: ChargerPlatformFile_ReadBattProfileFile  qcom Battery Profile File Open status = Success 
+QcomChagerDxe: Set boot service variable <BatteryProfileVendor> = androidboot.profile_vendor_id=FF
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102451 
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102423 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102423 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+3, 3, Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+3, 3, UEFI Total : 1376 ms
+POST Time      [ 3585] OS Loader
+Loader Build Info: Jun  5 2024 14:44:27
+VB: RWDeviceState: Succeed using rpmb!
+Unlock token and signature is valid!
+ PON Reason is 1 cold_boot:1
+Total DDR Size: 0x00000001FBB00000 
+platform: 0x2D, version: 0x90000
+getting IsColdBoot reset status: 1, key: 0
+KeyPress:0, BootReason:2
+Fastboot=1, Recovery:0, Exaid:0
+GetVmData: No Vm data present! Status = (0x3)
+VM Hyp calls not present
+Launching fastboot
+Fastboot Build Info: Jun  5 2024 14:44:14
+usb_shared_hs_phy_init: hs phy cfg size: 12
+usb_shared_ss_phy_init: ss phy cfg size: 143
+ssusb_phy_init_success_lane_A: 0
+Fastboot: Initializing...
+Total DDR Size: 0x00000001FBB00000 
+3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+Token Length: 128
+VB: readDebugPolicy: ScmSipSysCall Status: (0x7)
+Error Get DebugPolicy: Device Error
+Fastboot: Processing commands
+Picture 1 Successfully Loaded
+display picture 1  [ 4002]
+4, Dev_Common_Speed: Bus Speed: High
+Handling Cmd: download:025d1000
+Download Finished
+Handling Cmd: boot
+A/B retry count NOT decremented
+Booting from slot (_a)
+Booting Into Mission Mode
+Loading Image Start : 19334 ms
+Loading Image Done : 19335 ms
+Total Image Read size : 4096 Bytes
+Load Image vbmeta_a total time: 1 ms 
+avb_vbmeta_image.c:206: ERROR: Hash does not match!
+avb_slot_verify.c:577: ERROR: vbmeta_a: Error verifying vbmeta image: HASH_MISMATCH
+Load Image dtbo_a total time: 36 ms 
+Load Image vendor_boot_a total time: 105 ms 
+GetHandleInfo: No media!
+AvbGetSizeOfPartition: GetHandleInfo failedVB2: Authenticate complete! boot state is: orange
+VB2: boot state: orange(1)
+Display_Utils_ShowCustLogo: hw_country CN, PictureIndex = 2
+Picture 2 Successfully Loaded
+display picture 2  [19552]
+Memory Base Address: 0x80000000
+Decompressing kernel image total time: 9475 ms
+ApplyOverlay: ufdt apply overlay failed
+Error: Dtb overlay failed
+Handling Cmd: download:025d1000
+Download Finished
+Handling Cmd: boot
+A/B retry count NOT decremented
+Booting from slot (_a)
+Booting Into Mission Mode
+Loading Image Start : 210037 ms
+Loading Image Done : 210039 ms
+Total Image Read size : 4096 Bytes
+Load Image vbmeta_a total time: 1 ms 
+avb_vbmeta_image.c:206: ERROR: Hash does not match!
+avb_slot_verify.c:577: ERROR: vbmeta_a: Error verifying vbmeta image: HASH_MISMATCH
+Load Image dtbo_a total time: 36 ms 
+Load Image vendor_boot_a total time: 106 ms 
+GetHandleInfo: No media!
+AvbGetSizeOfPartition: GetHandleInfo failedKeyMasterSendRotAndBootState: Set ROT err, Status: Success, response status: -15
+Err: line:1480 LoadImageAndAuthVB2() status: Load Error
+No bootable slots found enter fastboot mode
+VB2: boot state: red(3)
+LoadImageAndAuth failed Load Error
+Handling Cmd: reboot-bootloader
+Rebooting the device into bootloader mode
+Start EBS        [237609] 
+_hash_seg_auth_timestamp
+D -       821 - bl_sec_segs_hash_verify_timestamp
+D -        35 - pbl_populate_shared_data_and_exit_timestamp
+S -     75463 - PBL, End
+B -     89426 - SBL1, Start
+B -    196633 - SBL1 BUILD @ 14:08:39 on Jun  5 2024
+B -    200781 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+D -     10614 - sbl1_hw_init
+D -        30 - boot_flash_init
+B -    278251 - UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+B -    279990 - UFS Boot LUN: 1
+D -      5399 - Auth Metadata
+D -     86772 - sbl1_xblconfig_init
+D -         0 - boot_config_data_table_default_init
+B -    304786 - Using default CDT
+D -      4728 - boot_config_data_table_init
+B -    312594 - CDT Version:3,Platform ID:35,Major ID:1,Minor ID:0,Subtype:0
+D -     17354 - sbl1_hw_platform_pre_ddr
+D -         0 - devcfg init
+B -    342911 - gpio6 ADC = 0,gpio6_data = 0
+B -    342942 - gpio6 npercent = 0
+B -    347120 - platform id is not found in the table
+B -    352610 - PM: PM 0=0x8000028000000001:0x0 
+B -    355416 - PM: PM 1=0x8000018000000040:0x0 
+B -    359869 - PM: PM 2=0x8000018000000020:0x0 
+B -    364353 - PM: PM 4=0x8000018000000020:0x0 
+B -    368806 - PM: PM 5=0x8000018000000040:0x0 
+B -    373259 - PM: HARD RESET by PS_HOLD
+B -    380884 - PM: PMA_2 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    381524 - PM: PMA_3 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    488030 - PM: SET_VAL:Skip
+B -    488610 - PM: PSI: b0x00_v0x53
+B -    495411 - PM: Device Init # SPMI Transn: 5436
+B -    514931 - gpio6 ADC = 837781,gpio6_data = 223
+B -    514962 - gpio6 npercent = 29387
+B -    519781 - Product name is thyme
+B -    523441 - PM: read Platform type 0x2d
+B -    527070 - PM: Driver Init # SPMI Transn: 726
+B -    531767 - gpio6 ADC = 837781,gpio6_data = 223
+B -    535610 - gpio6 npercent = 29387
+B -    540429 - Product name is thyme
+B -    548542 - PM: battery Id: 102568
+B -    549518 - gpio6 ADC = 837716,gpio6_data = 223
+B -    552141 - gpio6 npercent = 29387
+B -    556960 - Product name is thyme
+B -    561474 - gpio6 ADC = 837716,gpio6_data = 223
+B -    564128 - gpio6 npercent = 29387
+B -    568947 - Product name is thyme
+B -    572729 - PM: APSD result: 255
+B -    576114 - PM: APSD in progress
+B -    580293 - gpio6 ADC = 837781,gpio6_data = 223
+B -    582916 - gpio6 npercent = 29387
+B -    587735 - Product name is thyme
+B -    591547 - PM: Vbatt:4383;Ibatt:295
+B -    595360 - PM: CHG Init # SPMI Transn: 85
+D -    264954 - pmic XBL init
+D -     26535 - vsense_railway_cpr init
+D -    299663 - sbl1_hw_pre_ddr_init
+D -        30 - boot_dload_handle_forced_dload_timeout
+B -    636535 - sbl1_ddr_set_params
+B -    641537 - sbl1_ddr_set_params(): platform:35, load ddr trainging data
+D -      1525 - sbl1_load_ddr_training_data
+D -     15677 - sbl1_ddr_set_params
+B -    673013 - eCDT MRR - Data Starting Address: 0x09066D00
+B -    673104 - Mi MRR 0x05 = 0xff
+B -    678716 - Mi MRR 0x06 = 0x06
+B -    681949 - Mi MRR 0x07 = 0x00
+B -    685335 - Mi MRR 0x31 = 0xbb
+B -    688629 - ddr serial number: f021bb5793080080
+B -    693082 - DSF version = 156.8.18
+B -    696284 - Manufacturer ID = ff, Device Type = 8
+B -    699883 - Rank 0 size = 4096 MB, Rank 1 size = 4096 MB
+D -     48922 - sbl1_ddr_init
+D -         0 - boot_pre_ddi_entry
+B -    713090 - do_ddr_training, Start
+B -    717268 - DDR Training Failed Times = 0
+B -    746365 - DDR: Start of DDR Training Restore
+B -    755790 - Frequency = 1805 MHz
+B -    755790 - DDR: End of DDR Training Restore
+D -     43005 - do_ddr_training, Delta
+B -    764025 - magic str match
+B -    767258 - gsort_version:offset:8.val:0x1
+B -    770186 - trigger bit map is null
+D -     61396 - sbl1_do_ddr_training
+B -    778329 - magic str match
+B -    781562 - gsort_version:offset:8.val:0x1
+B -    784521 - trigger bit map is null
+D -     10645 - sbl1_do_ddr_gsort
+D -        30 - sbl1_hand_control_to_devprog_ddr
+D -      1007 - boot_ddi_entry
+B -    800076 - Pimem init cmd, entry
+D -     10736 - Pimem init cmd, exit
+D -     13908 - sbl1_post_ddr_init
+D -         0 - sbl1_hw_init_secondary
+B -    821121 - ADC done - mv: 837716, percent: 29279
+B -    823896 - Product name is thyme
+D -      8479 - sbl1_hw_reset_platform_type
+B -    833077 - ADC done - mv: 648724, percent: 22674
+B -    836310 - HW version is MP
+D -      8936 - sbl1_hw_reset_platform_version
+B -    844423 - APDP Image Load, Start
+D -      4148 - APDP Image Loaded, Delta - (0 Bytes)
+D -         0 - boot_dload_dump_security_regions
+B -    857019 - usb: UFS Serial - 5e201ea2
+B -   1469917 - usb: chgr -  CDP_CHARGER
+B -   1470374 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+B -   1679360 - usb: usb_dp_toggled_for_cdp , 0xc8
+D -    822433 - boot_dload_check
+D -         0 - boot_cache_set_memory_barrier
+D -         0 - boot_smem_debug_init
+D -       397 - boot_smem_init
+D -         0 - boot_smem_alloc_for_minidump
+B -   1697630 - PM: SMEM Chgr Info Write Success
+D -      4118 - boot_smem_store_pon_status
+D -        30 - boot_smem_store_ddr_status
+D -        31 - sbl1_hw_platform_smem
+D -        61 - boot_ddr_share_data_to_aop
+D -       549 - boot_clock_init_rpm
+D -         0 - boot_vsense_copy_to_smem
+D -         0 - boot_share_flash_data
+D -        31 - boot_populate_ram_partition_table
+D -        30 - boot_populate_ddr_details_shared_table
+D -         0 - sbl1_tlmm_init
+D -         0 - sbl1_efs_handle_cookies
+D -         0 - boot_apt_test
+B -   1748290 - OEM_MISC Image Load, Start
+D -      2562 - OEM_MISC Image Loaded, Delta - (0 Bytes)
+B -   1754878 - QTI_MISC Image Load, Start
+D -      5063 - QTI_MISC Image Loaded, Delta - (0 Bytes)
+B -   1771714 - PM: PM Total Mem Allocated: 3312 
+D -      7838 - sbl1_pm_aop_pre_init_wrapper
+B -   1776289 - AOP Image Load, Start
+D -      5154 - Auth Metadata
+D -      1952 - Segments hash check
+D -     15250 - AOP Image Loaded, Delta - (198280 Bytes)
+B -   1794864 - QSEE Dev Config Image Load, Start
+D -      5063 - Auth Metadata
+D -       610 - Segments hash check
+D -     13603 - QSEE Dev Config Image Loaded, Delta - (45556 Bytes)
+B -   1817495 - QSEE Image Load, Start
+D -      8357 - Auth Metadata
+D -     20344 - Segments hash check
+D -     67710 - QSEE Image Loaded, Delta - (3141629 Bytes)
+D -       152 - sbl1_hw_play_vibr
+B -   1894050 - SEC Image Load, Start
+D -      5032 - Auth Metadata
+D -       274 - Segments hash check
+D -     11315 - SEC Image Loaded, Delta - (7560 Bytes)
+B -   1908812 - CPUCPFW Image Load, Start
+D -      4849 - CPUCPFW Image Loaded, Delta - (0 Bytes)
+B -   1917504 - QHEE Image Load, Start
+D -      5094 - Auth Metadata
+D -      2958 - Segments hash check
+D -     14915 - QHEE Image Loaded, Delta - (440120 Bytes)
+B -   1935743 - OEM_HYP Image Load, Start
+D -      5246 - OEM_HYP Image Loaded, Delta - (0 Bytes)
+B -   1944832 - STI Image Load, Start
+D -      5094 - STI Image Loaded, Delta - (0 Bytes)
+B -   1953952 - APPSBL Image Load, Start
+D -      5124 - Auth Metadata
+D -     13176 - Segments hash check
+D -     25528 - APPSBL Image Loaded, Delta - (2555904 Bytes)
+D -         0 - sbl1_appsbl_arch_determination
+B -   1988783 - SBL1, End
+D -   1903169 - SBL1, Delta
+S - Flash Throughput, 260000 KB/s  (6491695 Bytes,  24962 us)
+S - DDR Frequency, 1555 MHz
+UEFI Start     [ 2213]
+ - 0x09FC01000 [ 2217] Sec.efi
+ASLR        : ON
+DEP         : ON (RTB)
+Timer Delta : +0 mS
+RAM Entry 0 : Base 0x080000000  Size 0x03BB00000
+RAM Entry 1 : Base 0x180000000  Size 0x100000000
+RAM Entry 2 : Base 0x0C0000000  Size 0x0C0000000
+Total RAM   : 0x1FBB00000
+UEFI Ver    : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Build Info  : 64b Jun  5 2024 14:09:11
+Boot Device : UFS
+PROD Mode   : TRUE
+Retail      : TRUE
+PM0: 30, PM1: 32, PM2: 39, PM3: 33, PM4: 42, PM5: 36, 
+UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+UFS Boot LUN: 1
+HW Wdog Setting from PCD : Disabled
+DisplayDxe: K11A PlatformClientInitFunc done!
+DispalyDxe: id1: 0, id2: 1, GetPanelId: lcd id = 0x4
+DispalyDxe: GetOledPmicId: oled pmic id = 0x2
+DispalyDxe: Set boot service variable <DisplayOledPanelId> = androidboot.oled_panel_id=0B
+DispalyDxe: Set boot service variable <DisplayOledPmicId> = androidboot.oled_pmic_id=0A
+J2 DSI panel id:0x40
+DisplayDxe: J2S MP 42 02 0a amoled dsc cmd
+DisplayDxe: Resolution 1080x2340 (1 intf)
+Overriding PIL cfg by caller
+pil-SPSS failed to validate firmware metadata return Device Error
+pil-SPSS Failed to validate metadata
+SPSSDxe:: SPSSDxe_LoadSPSS ProcessPilImageExt = Load Error 
+[VibratorDxe]: VibratorEntryPoint enter
+Read Dsi White Color Coordinate Register: 01 F4 03 00 00 03 01 05 
+Read White Color Coordinate: 01 F4 03 00 00 03 01 05 
+DispalyDxe: Set boot service variable <DisplayOledPanelWp> = androidboot.oled_wp=01f4030000030105
+2, 2, 2, 2, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102409 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102409 
+2, PmicDxe:: PmicSchgSetChargerDefaultSetting Setting ICL = 500 mA 
+2, PmicDxe:: PmicSchgInitialChargerCheckup APSD done status: 1, Port Type = 2 
+2, PmicDxe:: PmicSchgInitialChargerCheckup Setting ICL = 1500 mA (port type = 2)
+2, 2, QcomChargerDxe:: ChargerPlatform_Init Enabled WDOG.
+UsbConfigLibOpenProtocols: PMI version (0x20)
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 0, mode 0
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 1, mode 0
+UsbConfigPortsQueryConnectionChange: usbport->connectstate: ATT
+2, APC1 IDDQ WC 0 , L2:0, CPU[0]:175, CPU[1]:175, CPU[2]:175, CPU[3]:175
+ APC1 Total 700
+LoadSys  TIME 0ms
+tsens  TIME 2ms
+scm  TIME 3ms
+Load CPU 0 Slp: 0x61, Int: 0x1F
+Load CPU 1 Slp: 0xE0, Int: 0xFFFFFF65
+Load CPU 2 Slp: 0xC1, Int: 0xFFFFFEEA
+Load CPU 3 Slp: 0x107, Int: 0xFFFFFFB1
+Load GPU 0 Slp: 0xB7, Int: 0x145 adc_min:0x1BB adc_max:0x182
+Load NPU 0 Slp: 0x2A, Int: 0x44
+LmhIsenseInit Pre CPU  TIME 0ms
+GLD IDDQ WC 0
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post CPU  TIME 0ms
+GPU IDDQ 33
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 1ms
+LmhIsenseInit Post GPU  TIME 1ms
+Entering in func1 of NPU  TIME 1ms
+NPU IDDQ 40
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post NPU  TIME 2ms
+isense  TIME 6ms
+ISENSE TOTAL TIME 6ms
+Disp init wait [ 2930] 
+Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+-----------------------------
+Platform Init  [ 3207] BDS
+INFO: UEFI NV tables are enabled as VOLATILE!
+UEFI Ver   : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Platform           : J2S
+Chip Name          : SM8250
+Chip Ver           : 2.1
+Chip Serial Number : 0x5E840E38
+Silver cluster Core 0 Freq: 1516 MHz
+-----------------------------
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102423 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102423 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+QcomChargerDxe:: ds_status is 00,00,08,03,02,00,00,00
+Ready to write 0x33 to maxim IC!
+RomID = 9F,51,39,14,13,F0,04,20
+crc_low_first = 20
+QcomChargerDxe:: ds_romid is 9F,51,39,14,13,F0,04,20
+QcomChargerDxe:: ds_page0 is FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF
+QcomChargerDxe:: ChargerPlatformFile_ReadBattProfileFile  qcom Battery Profile File Open status = Success 
+QcomChagerDxe: Set boot service variable <BatteryProfileVendor> = androidboot.profile_vendor_id=FF
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102395 
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102395 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102395 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+3, 3, Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+3, 3, UEFI Total : 1373 ms
+POST Time      [ 3586] OS Loader
+Loader Build Info: Jun  5 2024 14:44:27
+VB: RWDeviceState: Succeed using rpmb!
+Unlock token and signature is valid!
+ PON Reason is 1 cold_boot:1
+Total DDR Size: 0x00000001FBB00000 
+platform: 0x2D, version: 0x90000
+getting IsColdBoot reset status: 1, key: 0
+KeyPress:0, BootReason:2
+Fastboot=1, Recovery:0, Exaid:0
+GetVmData: No Vm data present! Status = (0x3)
+VM Hyp calls not present
+Launching fastboot
+Fastboot Build Info: Jun  5 2024 14:44:14
+usb_shared_hs_phy_init: hs phy cfg size: 12
+usb_shared_ss_phy_init: ss phy cfg size: 143
+ssusb_phy_init_success_lane_A: 0
+Fastboot: Initializing...
+Total DDR Size: 0x00000001FBB00000 
+3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+Token Length: 128
+VB: readDebugPolicy: ScmSipSysCall Status: (0x7)
+Error Get DebugPolicy: Device Error
+Fastboot: Processing commands
+Picture 1 Successfully Loaded
+display picture 1  [ 4001]
+4, Dev_Common_Speed: Bus Speed: High
+Handling Cmd: download:025d1000
+Download Finished
+Handling Cmd: boot
+A/B retry count NOT decremented
+Booting from slot (_a)
+Booting Into Mission Mode
+Loading Image Start : 6460 ms
+Loading Image Done : 6461 ms
+Total Image Read size : 4096 Bytes
+Load Image vbmeta_a total time: 1 ms 
+avb_vbmeta_image.c:206: ERROR: Hash does not match!
+avb_slot_verify.c:577: ERROR: vbmeta_a: Error verifying vbmeta image: HASH_MISMATCH
+Load Image dtbo_a total time: 36 ms 
+Load Image vendor_boot_a total time: 104 ms 
+GetHandleInfo: No media!
+AvbGetSizeOfPartition: GetHandleInfo failedVB2: Authenticate complete! boot state is: orange
+VB2: boot state: orange(1)
+Display_Utils_ShowCustLogo: hw_country CN, PictureIndex = 2
+Picture 2 Successfully Loaded
+display picture 2  [ 6675]
+Memory Base Address: 0x80000000
+Decompressing kernel image total time: 9474 ms
+ApplyOverlay: ufdt apply overlay failed
+Error: Dtb overlay failed
+Handling Cmd: reboot
+rebooting the device
+Start EBS        [34014] 
+_hash_seg_auth_timestamp
+D -       820 - bl_sec_segs_hash_verify_timestamp
+D -        37 - pbl_populate_shared_data_and_exit_timestamp
+S -     75436 - PBL, End
+B -     89487 - SBL1, Start
+B -    196725 - SBL1 BUILD @ 14:08:39 on Jun  5 2024
+B -    200842 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+D -     10614 - sbl1_hw_init
+D -         0 - boot_flash_init
+B -    279288 - UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+B -    281027 - UFS Boot LUN: 1
+D -      5368 - Auth Metadata
+D -     87810 - sbl1_xblconfig_init
+D -         0 - boot_config_data_table_default_init
+B -    305884 - Using default CDT
+D -      4727 - boot_config_data_table_init
+B -    313723 - CDT Version:3,Platform ID:35,Major ID:1,Minor ID:0,Subtype:0
+D -     17354 - sbl1_hw_platform_pre_ddr
+D -         0 - devcfg init
+B -    344070 - gpio6 ADC = 0,gpio6_data = 0
+B -    344070 - gpio6 npercent = 0
+B -    348279 - platform id is not found in the table
+B -    353769 - PM: PM 0=0x8000028000000001:0x0 
+B -    356575 - PM: PM 1=0x8000018000000040:0x0 
+B -    361028 - PM: PM 2=0x8000018000000020:0x0 
+B -    365512 - PM: PM 4=0x8000018000000020:0x0 
+B -    369965 - PM: PM 5=0x8000018000000040:0x0 
+B -    374448 - PM: HARD RESET by PS_HOLD
+B -    382043 - PM: PMA_2 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    382714 - PM: PMA_3 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    489250 - PM: SET_VAL:Skip
+B -    489830 - PM: PSI: b0x00_v0x53
+B -    496631 - PM: Device Init # SPMI Transn: 5436
+B -    516151 - gpio6 ADC = 837910,gpio6_data = 223
+B -    516182 - gpio6 npercent = 29387
+B -    521001 - Product name is thyme
+B -    524661 - PM: read Platform type 0x2d
+B -    528290 - PM: Driver Init # SPMI Transn: 726
+B -    532987 - gpio6 ADC = 837846,gpio6_data = 223
+B -    536830 - gpio6 npercent = 29387
+B -    541649 - Product name is thyme
+B -    549793 - PM: battery Id: 102589
+B -    550738 - gpio6 ADC = 837846,gpio6_data = 223
+B -    553361 - gpio6 npercent = 29387
+B -    558211 - Product name is thyme
+B -    562694 - gpio6 ADC = 837846,gpio6_data = 223
+B -    565348 - gpio6 npercent = 29387
+B -    570167 - Product name is thyme
+B -    573949 - PM: APSD result: 255
+B -    577334 - PM: APSD in progress
+B -    581513 - gpio6 ADC = 837910,gpio6_data = 223
+B -    584136 - gpio6 npercent = 29387
+B -    588955 - Product name is thyme
+B -    592767 - PM: Vbatt:4384;Ibatt:294
+B -    596580 - PM: CHG Init # SPMI Transn: 85
+D -    265045 - pmic XBL init
+D -     22417 - vsense_railway_cpr init
+D -    295606 - sbl1_hw_pre_ddr_init
+D -         0 - boot_dload_handle_forced_dload_timeout
+B -    633637 - sbl1_ddr_set_params
+B -    638639 - sbl1_ddr_set_params(): platform:35, load ddr trainging data
+D -      1525 - sbl1_load_ddr_training_data
+D -     15677 - sbl1_ddr_set_params
+B -    670115 - eCDT MRR - Data Starting Address: 0x09066D00
+B -    670207 - Mi MRR 0x05 = 0xff
+B -    675819 - Mi MRR 0x06 = 0x06
+B -    679052 - Mi MRR 0x07 = 0x00
+B -    682437 - Mi MRR 0x31 = 0xbb
+B -    685731 - ddr serial number: f021bb5793080080
+B -    690184 - DSF version = 156.8.18
+B -    693387 - Manufacturer ID = ff, Device Type = 8
+B -    696986 - Rank 0 size = 4096 MB, Rank 1 size = 4096 MB
+D -     48922 - sbl1_ddr_init
+D -         0 - boot_pre_ddi_entry
+B -    710192 - do_ddr_training, Start
+B -    714371 - DDR Training Failed Times = 0
+B -    743468 - DDR: Start of DDR Training Restore
+B -    752892 - Frequency = 1805 MHz
+B -    752892 - DDR: End of DDR Training Restore
+D -     43005 - do_ddr_training, Delta
+B -    761127 - magic str match
+B -    764360 - gsort_version:offset:8.val:0x1
+B -    767288 - trigger bit map is null
+D -     61397 - sbl1_do_ddr_training
+B -    775432 - magic str match
+B -    778665 - gsort_version:offset:8.val:0x1
+B -    781623 - trigger bit map is null
+D -     10644 - sbl1_do_ddr_gsort
+D -         0 - sbl1_hand_control_to_devprog_ddr
+D -      1006 - boot_ddi_entry
+B -    797178 - Pimem init cmd, entry
+D -     10736 - Pimem init cmd, exit
+D -     13908 - sbl1_post_ddr_init
+D -        31 - sbl1_hw_init_secondary
+B -    818223 - ADC done - mv: 837910, percent: 29286
+B -    820999 - Product name is thyme
+D -      8479 - sbl1_hw_reset_platform_type
+B -    830210 - ADC done - mv: 648788, percent: 22676
+B -    833443 - HW version is MP
+D -      8937 - sbl1_hw_reset_platform_version
+B -    841556 - APDP Image Load, Start
+D -      4117 - APDP Image Loaded, Delta - (0 Bytes)
+D -        30 - boot_dload_dump_security_regions
+B -    854122 - usb: UFS Serial - 5e201ea2
+B -   1477084 - usb: chgr -  CDP_CHARGER
+B -   1477542 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+B -   1686528 - usb: usb_dp_toggled_for_cdp , 0xc8
+D -    832497 - boot_dload_check
+D -         0 - boot_cache_set_memory_barrier
+D -        30 - boot_smem_debug_init
+D -       366 - boot_smem_init
+D -         0 - boot_smem_alloc_for_minidump
+B -   1704797 - PM: SMEM Chgr Info Write Success
+D -      4087 - boot_smem_store_pon_status
+D -         0 - boot_smem_store_ddr_status
+D -        30 - sbl1_hw_platform_smem
+D -        61 - boot_ddr_share_data_to_aop
+D -       549 - boot_clock_init_rpm
+D -         0 - boot_vsense_copy_to_smem
+D -         0 - boot_share_flash_data
+D -        30 - boot_populate_ram_partition_table
+D -        61 - boot_populate_ddr_details_shared_table
+D -         0 - sbl1_tlmm_init
+D -         0 - sbl1_efs_handle_cookies
+D -         0 - boot_apt_test
+B -   1755427 - OEM_MISC Image Load, Start
+D -      2562 - OEM_MISC Image Loaded, Delta - (0 Bytes)
+B -   1762046 - QTI_MISC Image Load, Start
+D -      5063 - QTI_MISC Image Loaded, Delta - (0 Bytes)
+B -   1778882 - PM: PM Total Mem Allocated: 3312 
+D -      7839 - sbl1_pm_aop_pre_init_wrapper
+B -   1783457 - AOP Image Load, Start
+D -      5155 - Auth Metadata
+D -      1952 - Segments hash check
+D -     15311 - AOP Image Loaded, Delta - (198280 Bytes)
+B -   1802031 - QSEE Dev Config Image Load, Start
+D -      5033 - Auth Metadata
+D -       641 - Segments hash check
+D -     13573 - QSEE Dev Config Image Loaded, Delta - (45556 Bytes)
+B -   1824632 - QSEE Image Load, Start
+D -      8449 - Auth Metadata
+D -     20252 - Segments hash check
+D -     67740 - QSEE Image Loaded, Delta - (3141629 Bytes)
+D -       183 - sbl1_hw_play_vibr
+B -   1901217 - SEC Image Load, Start
+D -      4972 - Auth Metadata
+D -       275 - Segments hash check
+D -     11285 - SEC Image Loaded, Delta - (7560 Bytes)
+B -   1915918 - CPUCPFW Image Load, Start
+D -      4850 - CPUCPFW Image Loaded, Delta - (0 Bytes)
+B -   1924611 - QHEE Image Load, Start
+D -      5124 - Auth Metadata
+D -      2989 - Segments hash check
+D -     14945 - QHEE Image Loaded, Delta - (440120 Bytes)
+B -   1942880 - OEM_HYP Image Load, Start
+D -      5246 - OEM_HYP Image Loaded, Delta - (0 Bytes)
+B -   1952000 - STI Image Load, Start
+D -      5094 - STI Image Loaded, Delta - (0 Bytes)
+B -   1961089 - APPSBL Image Load, Start
+D -      5093 - Auth Metadata
+D -     13237 - Segments hash check
+D -     25559 - APPSBL Image Loaded, Delta - (2555904 Bytes)
+D -         0 - sbl1_appsbl_arch_determination
+B -   1995950 - SBL1, End
+D -   1910276 - SBL1, Delta
+S - Flash Throughput, 260000 KB/s  (6491695 Bytes,  24930 us)
+S - DDR Frequency, 1555 MHz
+UEFI Start     [ 2221]
+ - 0x09FC01000 [ 2225] Sec.efi
+ASLR        : ON
+DEP         : ON (RTB)
+Timer Delta : +1 mS
+RAM Entry 0 : Base 0x080000000  Size 0x03BB00000
+RAM Entry 1 : Base 0x180000000  Size 0x100000000
+RAM Entry 2 : Base 0x0C0000000  Size 0x0C0000000
+Total RAM   : 0x1FBB00000
+UEFI Ver    : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Build Info  : 64b Jun  5 2024 14:09:11
+Boot Device : UFS
+PROD Mode   : TRUE
+Retail      : TRUE
+PM0: 30, PM1: 32, PM2: 39, PM3: 33, PM4: 42, PM5: 36, 
+UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+UFS Boot LUN: 1
+HW Wdog Setting from PCD : Disabled
+DisplayDxe: K11A PlatformClientInitFunc done!
+DispalyDxe: id1: 0, id2: 1, GetPanelId: lcd id = 0x4
+DispalyDxe: GetOledPmicId: oled pmic id = 0x2
+DispalyDxe: Set boot service variable <DisplayOledPanelId> = androidboot.oled_panel_id=0B
+DispalyDxe: Set boot service variable <DisplayOledPmicId> = androidboot.oled_pmic_id=0A
+J2 DSI panel id:0x40
+DisplayDxe: J2S MP 42 02 0a amoled dsc cmd
+DisplayDxe: Resolution 1080x2340 (1 intf)
+Overriding PIL cfg by caller
+pil-SPSS failed to validate firmware metadata return Device Error
+pil-SPSS Failed to validate metadata
+SPSSDxe:: SPSSDxe_LoadSPSS ProcessPilImageExt = Load Error 
+[VibratorDxe]: VibratorEntryPoint enter
+Read Dsi White Color Coordinate Register: 01 F4 03 00 00 03 01 05 
+Read White Color Coordinate: 01 F4 03 00 00 03 01 05 
+DispalyDxe: Set boot service variable <DisplayOledPanelWp> = androidboot.oled_wp=01f4030000030105
+2, 2, 2, 2, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102409 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102409 
+2, PmicDxe:: PmicSchgSetChargerDefaultSetting Setting ICL = 500 mA 
+2, PmicDxe:: PmicSchgInitialChargerCheckup APSD done status: 1, Port Type = 2 
+2, PmicDxe:: PmicSchgInitialChargerCheckup Setting ICL = 1500 mA (port type = 2)
+2, 2, QcomChargerDxe:: ChargerPlatform_Init Enabled WDOG.
+UsbConfigLibOpenProtocols: PMI version (0x20)
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 0, mode 0
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 1, mode 0
+UsbConfigPortsQueryConnectionChange: usbport->connectstate: ATT
+2, APC1 IDDQ WC 0 , L2:0, CPU[0]:175, CPU[1]:175, CPU[2]:175, CPU[3]:175
+ APC1 Total 700
+LoadSys  TIME 0ms
+tsens  TIME 2ms
+scm  TIME 3ms
+Load CPU 0 Slp: 0x61, Int: 0x1F
+Load CPU 1 Slp: 0xE0, Int: 0xFFFFFF65
+Load CPU 2 Slp: 0xC1, Int: 0xFFFFFEEA
+Load CPU 3 Slp: 0x107, Int: 0xFFFFFFB1
+Load GPU 0 Slp: 0xB7, Int: 0x145 adc_min:0x1BB adc_max:0x182
+Load NPU 0 Slp: 0x2A, Int: 0x44
+LmhIsenseInit Pre CPU  TIME 0ms
+GLD IDDQ WC 0
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post CPU  TIME 0ms
+GPU IDDQ 33
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post GPU  TIME 1ms
+Entering in func1 of NPU  TIME 1ms
+NPU IDDQ 40
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post NPU  TIME 2ms
+isense  TIME 6ms
+ISENSE TOTAL TIME 6ms
+Disp init wait [ 2939] 
+Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+-----------------------------
+Platform Init  [ 3216] BDS
+INFO: UEFI NV tables are enabled as VOLATILE!
+UEFI Ver   : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Platform           : J2S
+Chip Name          : SM8250
+Chip Ver           : 2.1
+Chip Serial Number : 0x5E840E38
+Silver cluster Core 0 Freq: 1516 MHz
+-----------------------------
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102423 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102423 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+QcomChargerDxe:: ds_status is 00,00,08,03,02,00,00,00
+Ready to write 0x33 to maxim IC!
+RomID = 9F,51,39,14,13,F0,04,20
+crc_low_first = 20
+QcomChargerDxe:: ds_romid is 9F,51,39,14,13,F0,04,20
+QcomChargerDxe:: ds_page0 is FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF
+QcomChargerDxe:: ChargerPlatformFile_ReadBattProfileFile  qcom Battery Profile File Open status = Success 
+QcomChagerDxe: Set boot service variable <BatteryProfileVendor> = androidboot.profile_vendor_id=FF
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102395 
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102409 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102409 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+3, 3, Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+3, 3, UEFI Total : 1374 ms
+POST Time      [ 3595] OS Loader
+Loader Build Info: Jun  5 2024 14:44:27
+VB: RWDeviceState: Succeed using rpmb!
+Unlock token and signature is valid!
+ PON Reason is 1 cold_boot:1
+Total DDR Size: 0x00000001FBB00000 
+platform: 0x2D, version: 0x90000
+getting IsColdBoot reset status: 1, key: 0
+KeyPress:0, BootReason:34
+Fastboot=0, Recovery:0, Exaid:0
+GetVmData: No Vm data present! Status = (0x3)
+VM Hyp calls not present
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+3, Active Slot _a is bootable, retry count 6
+Booting from slot (_a)
+Booting Into Mission Mode
+Loading Image Start : 3636 ms
+Loading Image Done : 3637 ms
+Total Image Read size : 4096 Bytes
+Load Image vbmeta_a total time: 1 ms 
+avb_vbmeta_image.c:206: ERROR: Hash does not match!
+avb_slot_verify.c:577: ERROR: vbmeta_a: Error verifying vbmeta image: HASH_MISMATCH
+Load Image boot_a total time: 208 ms 
+Load Image dtbo_a total time: 36 ms 
+Load Image vendor_boot_a total time: 106 ms 
+GetHandleInfo: No media!
+AvbGetSizeOfPartition: GetHandleInfo failedVB2: Authenticate complete! boot state is: orange
+VB2: boot state: orange(1)
+Display_Utils_ShowCustLogo: hw_country CN, PictureIndex = 2
+Picture 2 Successfully Loaded
+display picture 2  [ 4123]
+fatal error is not set
+Memory Base Address: 0x80000000
+Apply Overlay total time: 434 ms 
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+4, uart_switch: NOT_SET
+VB: RWDeviceState: read_req err ! status: 0 read status: -15 
+VBRwDevice failed with: 00000050
+Unable to read display cmdline: 00000050
+VB: readDebugPolicy: ScmSipSysCall Status: (0x7)
+Error Get DebugPolicy: Device Error
+Cmdline: console=ttyMSM0,115200n8 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 androidboot.usbcontroller=a60000
+RAM Partitions
+Add Base: 0x0000000080000000 Available Length: 0x000000003BB00000 
+Add Base: 0x0000000180000000 Available Length: 0x0000000100000000 
+Add Base: 0x00000000C0000000 Available Length: 0x00000000C0000000 
+ERROR: Could not get splash memory region node
+pureason = 800001
+Update Device Tree total time: 62 ms 
+Shutting Down UEFI Boot Services: 4701 ms
+Start EBS        [ 4701] 
+_hash_seg_auth_timestamp
+D -       820 - bl_sec_segs_hash_verify_timestamp
+D -        33 - pbl_populate_shared_data_and_exit_timestamp
+S -     75432 - PBL, End
+B -     89426 - SBL1, Start
+B -    196633 - SBL1 BUILD @ 14:08:39 on Jun  5 2024
+B -    200781 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+D -     10583 - sbl1_hw_init
+D -        31 - boot_flash_init
+B -    266692 - UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+B -    268430 - UFS Boot LUN: 1
+D -      5398 - Auth Metadata
+D -     75518 - sbl1_xblconfig_init
+D -         0 - boot_config_data_table_default_init
+B -    293532 - Using default CDT
+D -      4727 - boot_config_data_table_init
+B -    301340 - CDT Version:3,Platform ID:35,Major ID:1,Minor ID:0,Subtype:0
+D -     17354 - sbl1_hw_platform_pre_ddr
+D -         0 - devcfg init
+B -    331687 - gpio6 ADC = 0,gpio6_data = 0
+B -    331718 - gpio6 npercent = 0
+B -    335896 - platform id is not found in the table
+B -    341386 - PM: PM 0=0x8000028000000001:0x0 
+B -    344192 - PM: PM 1=0x8000018000000040:0x0 
+B -    348676 - PM: PM 2=0x8000018000000020:0x0 
+B -    353129 - PM: PM 4=0x8000018000000020:0x0 
+B -    357582 - PM: PM 5=0x8000018000000040:0x0 
+B -    362065 - PM: HARD RESET by PS_HOLD
+B -    369660 - PM: PMA_2 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    370331 - PM: PMA_3 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    476867 - PM: SET_VAL:Skip
+B -    477447 - PM: PSI: b0x00_v0x53
+B -    484248 - PM: Device Init # SPMI Transn: 5436
+B -    503768 - gpio6 ADC = 837910,gpio6_data = 223
+B -    503799 - gpio6 npercent = 29387
+B -    508618 - Product name is thyme
+B -    512278 - PM: read Platform type 0x2d
+B -    515907 - PM: Driver Init # SPMI Transn: 726
+B -    520604 - gpio6 ADC = 837910,gpio6_data = 223
+B -    524447 - gpio6 npercent = 29387
+B -    529266 - Product name is thyme
+B -    537410 - PM: battery Id: 102589
+B -    538355 - gpio6 ADC = 837975,gpio6_data = 223
+B -    540978 - gpio6 npercent = 29387
+B -    545828 - Product name is thyme
+B -    550311 - gpio6 ADC = 837910,gpio6_data = 223
+B -    552965 - gpio6 npercent = 29387
+B -    557784 - Product name is thyme
+B -    561566 - PM: APSD result: 255
+B -    564951 - PM: APSD in progress
+B -    569130 - gpio6 ADC = 837975,gpio6_data = 223
+B -    571753 - gpio6 npercent = 29387
+B -    576572 - Product name is thyme
+B -    580384 - PM: Vbatt:4383;Ibatt:292
+B -    584197 - PM: CHG Init # SPMI Transn: 85
+D -    265045 - pmic XBL init
+D -     27511 - vsense_railway_cpr init
+D -    300700 - sbl1_hw_pre_ddr_init
+D -         0 - boot_dload_handle_forced_dload_timeout
+B -    626378 - sbl1_ddr_set_params
+B -    631350 - sbl1_ddr_set_params(): platform:35, load ddr trainging data
+D -      1555 - sbl1_load_ddr_training_data
+D -     15707 - sbl1_ddr_set_params
+B -    662856 - eCDT MRR - Data Starting Address: 0x09066D00
+B -    662948 - Mi MRR 0x05 = 0xff
+B -    668560 - Mi MRR 0x06 = 0x06
+B -    671793 - Mi MRR 0x07 = 0x00
+B -    675178 - Mi MRR 0x31 = 0xbb
+B -    678472 - ddr serial number: f021bb5793080080
+B -    682925 - DSF version = 156.8.18
+B -    686128 - Manufacturer ID = ff, Device Type = 8
+B -    689727 - Rank 0 size = 4096 MB, Rank 1 size = 4096 MB
+D -     48922 - sbl1_ddr_init
+D -         0 - boot_pre_ddi_entry
+B -    702933 - do_ddr_training, Start
+B -    707112 - DDR Training Failed Times = 0
+B -    736209 - DDR: Start of DDR Training Restore
+B -    745633 - Frequency = 1805 MHz
+B -    745633 - DDR: End of DDR Training Restore
+D -     43005 - do_ddr_training, Delta
+B -    753868 - magic str match
+B -    757101 - gsort_version:offset:8.val:0x1
+B -    760029 - trigger bit map is null
+D -     61397 - sbl1_do_ddr_training
+B -    768173 - magic str match
+B -    771406 - gsort_version:offset:8.val:0x1
+B -    774364 - trigger bit map is null
+D -     10644 - sbl1_do_ddr_gsort
+D -        31 - sbl1_hand_control_to_devprog_ddr
+D -      1006 - boot_ddi_entry
+B -    789919 - Pimem init cmd, entry
+D -     10736 - Pimem init cmd, exit
+D -     13908 - sbl1_post_ddr_init
+D -         0 - sbl1_hw_init_secondary
+B -    810964 - ADC done - mv: 838040, percent: 29291
+B -    813740 - Product name is thyme
+D -      8479 - sbl1_hw_reset_platform_type
+B -    822920 - ADC done - mv: 648918, percent: 22681
+B -    826184 - HW version is MP
+D -      8937 - sbl1_hw_reset_platform_version
+B -    834297 - APDP Image Load, Start
+D -      4117 - APDP Image Loaded, Delta - (0 Bytes)
+D -         0 - boot_dload_dump_security_regions
+B -    846863 - usb: UFS Serial - 5e201ea2
+B -   1469825 - usb: chgr -  CDP_CHARGER
+B -   1470283 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+B -   1679269 - usb: usb_dp_toggled_for_cdp , 0xc8
+D -    832497 - boot_dload_check
+D -         0 - boot_cache_set_memory_barrier
+D -        30 - boot_smem_debug_init
+D -       366 - boot_smem_init
+D -         0 - boot_smem_alloc_for_minidump
+B -   1697508 - PM: SMEM Chgr Info Write Success
+D -      4087 - boot_smem_store_pon_status
+D -         0 - boot_smem_store_ddr_status
+D -        30 - sbl1_hw_platform_smem
+D -        61 - boot_ddr_share_data_to_aop
+D -       549 - boot_clock_init_rpm
+D -         0 - boot_vsense_copy_to_smem
+D -         0 - boot_share_flash_data
+D -         0 - boot_populate_ram_partition_table
+D -        61 - boot_populate_ddr_details_shared_table
+D -         0 - sbl1_tlmm_init
+D -         0 - sbl1_efs_handle_cookies
+D -        31 - boot_apt_test
+B -   1748168 - OEM_MISC Image Load, Start
+D -      2562 - OEM_MISC Image Loaded, Delta - (0 Bytes)
+B -   1754787 - QTI_MISC Image Load, Start
+D -      5063 - QTI_MISC Image Loaded, Delta - (0 Bytes)
+B -   1771592 - PM: PM Total Mem Allocated: 3312 
+D -      7839 - sbl1_pm_aop_pre_init_wrapper
+B -   1776167 - AOP Image Load, Start
+D -      5155 - Auth Metadata
+D -      1922 - Segments hash check
+D -     15281 - AOP Image Loaded, Delta - (198280 Bytes)
+B -   1794772 - QSEE Dev Config Image Load, Start
+D -      5033 - Auth Metadata
+D -       610 - Segments hash check
+D -     13542 - QSEE Dev Config Image Loaded, Delta - (45556 Bytes)
+B -   1817342 - QSEE Image Load, Start
+D -      8388 - Auth Metadata
+D -     20191 - Segments hash check
+D -     67619 - QSEE Image Loaded, Delta - (3141629 Bytes)
+D -       153 - sbl1_hw_play_vibr
+B -   1893806 - SEC Image Load, Start
+D -      4941 - Auth Metadata
+D -       244 - Segments hash check
+D -     11224 - SEC Image Loaded, Delta - (7560 Bytes)
+B -   1908476 - CPUCPFW Image Load, Start
+D -      4850 - CPUCPFW Image Loaded, Delta - (0 Bytes)
+B -   1917199 - QHEE Image Load, Start
+D -      5033 - Auth Metadata
+D -      2958 - Segments hash check
+D -     14823 - QHEE Image Loaded, Delta - (440120 Bytes)
+B -   1935347 - OEM_HYP Image Load, Start
+D -      5276 - OEM_HYP Image Loaded, Delta - (0 Bytes)
+B -   1944466 - STI Image Load, Start
+D -      5063 - STI Image Loaded, Delta - (0 Bytes)
+B -   1953586 - APPSBL Image Load, Start
+D -      5094 - Auth Metadata
+D -     13237 - Segments hash check
+D -     25528 - APPSBL Image Loaded, Delta - (2555904 Bytes)
+D -         0 - sbl1_appsbl_arch_determination
+B -   1988417 - SBL1, End
+D -   1902834 - SBL1, Delta
+S - Flash Throughput, 259000 KB/s  (6491695 Bytes,  25053 us)
+S - DDR Frequency, 1555 MHz
+UEFI Start     [ 2213]
+ - 0x09FC01000 [ 2217] Sec.efi
+ASLR        : ON
+DEP         : ON (RTB)
+Timer Delta : +1 mS
+RAM Entry 0 : Base 0x080000000  Size 0x03BB00000
+RAM Entry 1 : Base 0x180000000  Size 0x100000000
+RAM Entry 2 : Base 0x0C0000000  Size 0x0C0000000
+Total RAM   : 0x1FBB00000
+UEFI Ver    : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Build Info  : 64b Jun  5 2024 14:09:11
+Boot Device : UFS
+PROD Mode   : TRUE
+Retail      : TRUE
+PM0: 30, PM1: 32, PM2: 39, PM3: 33, PM4: 42, PM5: 36, 
+UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+UFS Boot LUN: 1
+HW Wdog Setting from PCD : Disabled
+DisplayDxe: K11A PlatformClientInitFunc done!
+DispalyDxe: id1: 0, id2: 1, GetPanelId: lcd id = 0x4
+DispalyDxe: GetOledPmicId: oled pmic id = 0x2
+DispalyDxe: Set boot service variable <DisplayOledPanelId> = androidboot.oled_panel_id=0B
+DispalyDxe: Set boot service variable <DisplayOledPmicId> = androidboot.oled_pmic_id=0A
+J2 DSI panel id:0x40
+DisplayDxe: J2S MP 42 02 0a amoled dsc cmd
+DisplayDxe: Resolution 1080x2340 (1 intf)
+Overriding PIL cfg by caller
+pil-SPSS failed to validate firmware metadata return Device Error
+pil-SPSS Failed to validate metadata
+SPSSDxe:: SPSSDxe_LoadSPSS ProcessPilImageExt = Load Error 
+Read Dsi White Color Coordinate Register: 01 F4 03 00 00 03 01 05 
+Read White Color Coordinate: 01 F4 03 00 00 03 01 05 
+DispalyDxe: Set boot service variable <DisplayOledPanelWp> = androidboot.oled_wp=01f4030000030105
+[VibratorDxe]: VibratorEntryPoint enter
+2, 2, 2, 2, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102423 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102423 
+2, PmicDxe:: PmicSchgSetChargerDefaultSetting Setting ICL = 500 mA 
+2, PmicDxe:: PmicSchgInitialChargerCheckup APSD done status: 1, Port Type = 2 
+2, PmicDxe:: PmicSchgInitialChargerCheckup Setting ICL = 1500 mA (port type = 2)
+2, 2, QcomChargerDxe:: ChargerPlatform_Init Enabled WDOG.
+UsbConfigLibOpenProtocols: PMI version (0x20)
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 0, mode 0
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 1, mode 0
+UsbConfigPortsQueryConnectionChange: usbport->connectstate: ATT
+2, APC1 IDDQ WC 0 , L2:0, CPU[0]:175, CPU[1]:175, CPU[2]:175, CPU[3]:175
+ APC1 Total 700
+LoadSys  TIME 0ms
+tsens  TIME 2ms
+scm  TIME 3ms
+Load CPU 0 Slp: 0x61, Int: 0x1F
+Load CPU 1 Slp: 0xE0, Int: 0xFFFFFF65
+Load CPU 2 Slp: 0xC1, Int: 0xFFFFFEEA
+Load CPU 3 Slp: 0x107, Int: 0xFFFFFFB1
+Load GPU 0 Slp: 0xB7, Int: 0x145 adc_min:0x1BB adc_max:0x182
+Load NPU 0 Slp: 0x2A, Int: 0x44
+LmhIsenseInit Pre CPU  TIME 0ms
+GLD IDDQ WC 0
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post CPU  TIME 0ms
+GPU IDDQ 33
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post GPU  TIME 1ms
+Entering in func1 of NPU  TIME 1ms
+NPU IDDQ 40
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post NPU  TIME 2ms
+isense  TIME 6ms
+ISENSE TOTAL TIME 6ms
+Disp init wait [ 2928] 
+Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+-----------------------------
+Platform Init  [ 3202] BDS
+INFO: UEFI NV tables are enabled as VOLATILE!
+UEFI Ver   : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Platform           : J2S
+Chip Name          : SM8250
+Chip Ver           : 2.1
+Chip Serial Number : 0x5E840E38
+Silver cluster Core 0 Freq: 1516 MHz
+-----------------------------
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102380 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102380 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+QcomChargerDxe:: ds_status is 00,00,08,03,02,00,00,00
+Ready to write 0x33 to maxim IC!
+RomID = 9F,51,39,14,13,F0,04,20
+crc_low_first = 20
+QcomChargerDxe:: ds_romid is 9F,51,39,14,13,F0,04,20
+QcomChargerDxe:: ds_page0 is FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF
+QcomChargerDxe:: ChargerPlatformFile_ReadBattProfileFile  qcom Battery Profile File Open status = Success 
+QcomChagerDxe: Set boot service variable <BatteryProfileVendor> = androidboot.profile_vendor_id=FF
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102395 
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102395 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102395 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:4, voltage:4405, temp:25
+3, 3, Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+3, 3, UEFI Total : 1368 ms
+POST Time      [ 3581] OS Loader
+Loader Build Info: Jun  5 2024 14:44:27
+VB: RWDeviceState: Succeed using rpmb!
+Unlock token and signature is valid!
+ PON Reason is 1 cold_boot:1
+Total DDR Size: 0x00000001FBB00000 
+platform: 0x2D, version: 0x90000
+getting IsColdBoot reset status: 1, key: 0
+KeyPress:0, BootReason:1
+Fastboot=0, Recovery:1, Exaid:0
+GetVmData: No Vm data present! Status = (0x3)
+VM Hyp calls not present
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+3, A/B retry count NOT decremented
+Booting from slot (_a)
+Booting Into Recovery Mode
+Loading Image Start : 3617 ms
+Loading Image Done : 3618 ms
+Total Image Read size : 4096 Bytes
+Load Image vbmeta_a total time: 1 ms 
+avb_vbmeta_image.c:206: ERROR: Hash does not match!
+avb_slot_verify.c:577: ERROR: vbmeta_a: Error verifying vbmeta image: HASH_MISMATCH
+Load Image boot_a total time: 209 ms 
+Load Image dtbo_a total time: 36 ms 
+Load Image vendor_boot_a total time: 104 ms 
+GetHandleInfo: No media!
+AvbGetSizeOfPartition: GetHandleInfo failedVB2: Authenticate complete! boot state is: orange
+VB2: boot state: orange(1)
+Display_Utils_ShowCustLogo: hw_country CN, PictureIndex = 2
+Picture 2 Successfully Loaded
+display picture 2  [ 4103]
+fatal error is not set
+Memory Base Address: 0x80000000
+Apply Overlay total time: 433 ms 
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+4, uart_switch: NOT_SET
+VB: RWDeviceState: read_req err ! status: 0 read status: -15 
+VBRwDevice failed with: 00000050
+Unable to read display cmdline: 00000050
+VB: readDebugPolicy: ScmSipSysCall Status: (0x7)
+Error Get DebugPolicy: Device Error
+Cmdline: console=ttyMSM0,115200n8 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 androidboot.usbcontroller=a60000
+RAM Partitions
+Add Base: 0x0000000080000000 Available Length: 0x000000003BB00000 
+Add Base: 0x0000000180000000 Available Length: 0x0000000100000000 
+Add Base: 0x00000000C0000000 Available Length: 0x00000000C0000000 
+ERROR: Could not get splash memory region node
+pureason = 40001
+Update Device Tree total time: 62 ms 
+Shutting Down UEFI Boot Services: 4679 ms
+Start EBS        [ 4679] 
+_hash_seg_auth_timestamp
+D -       821 - bl_sec_segs_hash_verify_timestamp
+D -        36 - pbl_populate_shared_data_and_exit_timestamp
+S -     75466 - PBL, End
+B -     89517 - SBL1, Start
+B -    196755 - SBL1 BUILD @ 14:08:39 on Jun  5 2024
+B -    200873 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+D -     10614 - sbl1_hw_init
+D -         0 - boot_flash_init
+B -    321592 - UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+B -    323330 - UFS Boot LUN: 1
+D -      5398 - Auth Metadata
+D -    130052 - sbl1_xblconfig_init
+D -         0 - boot_config_data_table_default_init
+B -    348188 - Using default CDT
+D -      4727 - boot_config_data_table_init
+B -    355996 - CDT Version:3,Platform ID:35,Major ID:1,Minor ID:0,Subtype:0
+D -     17354 - sbl1_hw_platform_pre_ddr
+D -         0 - devcfg init
+B -    386343 - gpio6 ADC = 0,gpio6_data = 0
+B -    386374 - gpio6 npercent = 0
+B -    390583 - platform id is not found in the table
+B -    396042 - PM: PM 0=0x8000028000000001:0x0 
+B -    398848 - PM: PM 1=0x8000018000000040:0x0 
+B -    403332 - PM: PM 2=0x8000018000000020:0x0 
+B -    407815 - PM: PM 4=0x8000018000000020:0x0 
+B -    412268 - PM: PM 5=0x8000018000000040:0x0 
+B -    416752 - PM: HARD RESET by PS_HOLD
+B -    424346 - PM: PMA_2 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    425017 - PM: PMA_3 PON:HARD ON:PON POFF:PS OFF:POFF
+B -    531554 - PM: SET_VAL:Skip
+B -    532133 - PM: PSI: b0x00_v0x53
+B -    538935 - PM: Device Init # SPMI Transn: 5436
+B -    558455 - gpio6 ADC = 837716,gpio6_data = 223
+B -    558485 - gpio6 npercent = 29387
+B -    563304 - Product name is thyme
+B -    566964 - PM: read Platform type 0x2d
+B -    570594 - PM: Driver Init # SPMI Transn: 726
+B -    575291 - gpio6 ADC = 837781,gpio6_data = 223
+B -    579134 - gpio6 npercent = 29387
+B -    583953 - Product name is thyme
+B -    592096 - PM: battery Id: 102609
+B -    593042 - gpio6 ADC = 837716,gpio6_data = 223
+B -    595665 - gpio6 npercent = 29387
+B -    600514 - Product name is thyme
+B -    604998 - gpio6 ADC = 837781,gpio6_data = 223
+B -    607651 - gpio6 npercent = 29387
+B -    612470 - Product name is thyme
+B -    616252 - PM: APSD result: 255
+B -    619638 - PM: APSD in progress
+B -    623816 - gpio6 ADC = 837781,gpio6_data = 223
+B -    626439 - gpio6 npercent = 29387
+B -    631258 - Product name is thyme
+B -    635071 - PM: Vbatt:4384;Ibatt:304
+B -    638883 - PM: CHG Init # SPMI Transn: 85
+D -    265075 - pmic XBL init
+D -     25498 - vsense_railway_cpr init
+D -    298748 - sbl1_hw_pre_ddr_init
+D -         0 - boot_dload_handle_forced_dload_timeout
+B -    679052 - sbl1_ddr_set_params
+B -    684054 - sbl1_ddr_set_params(): platform:35, load ddr trainging data
+D -      1525 - sbl1_load_ddr_training_data
+D -     15677 - sbl1_ddr_set_params
+B -    715530 - eCDT MRR - Data Starting Address: 0x09066D00
+B -    715621 - Mi MRR 0x05 = 0xff
+B -    721233 - Mi MRR 0x06 = 0x06
+B -    724466 - Mi MRR 0x07 = 0x00
+B -    727852 - Mi MRR 0x31 = 0xbb
+B -    731146 - ddr serial number: f021bb5793080080
+B -    735599 - DSF version = 156.8.18
+B -    738801 - Manufacturer ID = ff, Device Type = 8
+B -    742400 - Rank 0 size = 4096 MB, Rank 1 size = 4096 MB
+D -     48922 - sbl1_ddr_init
+D -         0 - boot_pre_ddi_entry
+B -    755607 - do_ddr_training, Start
+B -    759785 - DDR Training Failed Times = 0
+B -    788882 - DDR: Start of DDR Training Restore
+B -    798307 - Frequency = 1805 MHz
+B -    798307 - DDR: End of DDR Training Restore
+D -     43005 - do_ddr_training, Delta
+B -    806542 - magic str match
+B -    809775 - gsort_version:offset:8.val:0x1
+B -    812703 - trigger bit map is null
+D -     61396 - sbl1_do_ddr_training
+B -    820846 - magic str match
+B -    824079 - gsort_version:offset:8.val:0x1
+B -    827038 - trigger bit map is null
+D -     10645 - sbl1_do_ddr_gsort
+D -        30 - sbl1_hand_control_to_devprog_ddr
+D -      1007 - boot_ddi_entry
+B -    842593 - Pimem init cmd, entry
+D -     10736 - Pimem init cmd, exit
+D -     13908 - sbl1_post_ddr_init
+D -         0 - sbl1_hw_init_secondary
+B -    863638 - ADC done - mv: 837716, percent: 29279
+B -    866413 - Product name is thyme
+D -      8479 - sbl1_hw_reset_platform_type
+B -    875594 - ADC done - mv: 648594, percent: 22669
+B -    878827 - HW version is MP
+D -      8936 - sbl1_hw_reset_platform_version
+B -    886940 - APDP Image Load, Start
+D -      4148 - APDP Image Loaded, Delta - (0 Bytes)
+D -         0 - boot_dload_dump_security_regions
+B -    899536 - usb: UFS Serial - 5e201ea2
+B -   1472204 - usb: chgr -  CDP_CHARGER
+B -   1472662 - usb: usb_shared_hs_phy_init: hs phy cfg size , 0xc
+B -   1681648 - usb: usb_dp_toggled_for_cdp , 0xc8
+D -    782203 - boot_dload_check
+D -         0 - boot_cache_set_memory_barrier
+D -         0 - boot_smem_debug_init
+D -       396 - boot_smem_init
+D -         0 - boot_smem_alloc_for_minidump
+B -   1699917 - PM: SMEM Chgr Info Write Success
+D -      4117 - boot_smem_store_pon_status
+D -        31 - boot_smem_store_ddr_status
+D -        30 - sbl1_hw_platform_smem
+D -        92 - boot_ddr_share_data_to_aop
+D -       549 - boot_clock_init_rpm
+D -        30 - boot_vsense_copy_to_smem
+D -         0 - boot_share_flash_data
+D -        30 - boot_populate_ram_partition_table
+D -        31 - boot_populate_ddr_details_shared_table
+D -         0 - sbl1_tlmm_init
+D -         0 - sbl1_efs_handle_cookies
+D -         0 - boot_apt_test
+B -   1750547 - OEM_MISC Image Load, Start
+D -      2562 - OEM_MISC Image Loaded, Delta - (0 Bytes)
+B -   1757166 - QTI_MISC Image Load, Start
+D -      5063 - QTI_MISC Image Loaded, Delta - (0 Bytes)
+B -   1774002 - PM: PM Total Mem Allocated: 3312 
+D -      7839 - sbl1_pm_aop_pre_init_wrapper
+B -   1778577 - AOP Image Load, Start
+D -      5124 - Auth Metadata
+D -      1922 - Segments hash check
+D -     15250 - AOP Image Loaded, Delta - (198280 Bytes)
+B -   1797090 - QSEE Dev Config Image Load, Start
+D -      5124 - Auth Metadata
+D -       640 - Segments hash check
+D -     13664 - QSEE Dev Config Image Loaded, Delta - (45556 Bytes)
+B -   1819782 - QSEE Image Load, Start
+D -      8387 - Auth Metadata
+D -     20374 - Segments hash check
+D -     67710 - QSEE Image Loaded, Delta - (3141629 Bytes)
+D -       152 - sbl1_hw_play_vibr
+B -   1896368 - SEC Image Load, Start
+D -      5002 - Auth Metadata
+D -       244 - Segments hash check
+D -     11316 - SEC Image Loaded, Delta - (7560 Bytes)
+B -   1911099 - CPUCPFW Image Load, Start
+D -      4850 - CPUCPFW Image Loaded, Delta - (0 Bytes)
+B -   1919822 - QHEE Image Load, Start
+D -      5063 - Auth Metadata
+D -      2958 - Segments hash check
+D -     14853 - QHEE Image Loaded, Delta - (440120 Bytes)
+B -   1937970 - OEM_HYP Image Load, Start
+D -      5246 - OEM_HYP Image Loaded, Delta - (0 Bytes)
+B -   1947089 - STI Image Load, Start
+D -      5063 - STI Image Loaded, Delta - (0 Bytes)
+B -   1956209 - APPSBL Image Load, Start
+D -      5094 - Auth Metadata
+D -     13298 - Segments hash check
+D -     25559 - APPSBL Image Loaded, Delta - (2555904 Bytes)
+D -         0 - sbl1_appsbl_arch_determination
+B -   1991101 - SBL1, End
+D -   1905396 - SBL1, Delta
+S - Flash Throughput, 261000 KB/s  (6491695 Bytes,  24869 us)
+S - DDR Frequency, 1555 MHz
+UEFI Start     [ 2216]
+ - 0x09FC01000 [ 2220] Sec.efi
+ASLR        : ON
+DEP         : ON (RTB)
+Timer Delta : +1 mS
+RAM Entry 0 : Base 0x080000000  Size 0x03BB00000
+RAM Entry 1 : Base 0x180000000  Size 0x100000000
+RAM Entry 2 : Base 0x0C0000000  Size 0x0C0000000
+Total RAM   : 0x1FBB00000
+UEFI Ver    : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Build Info  : 64b Jun  5 2024 14:09:11
+Boot Device : UFS
+PROD Mode   : TRUE
+Retail      : TRUE
+PM0: 30, PM1: 32, PM2: 39, PM3: 33, PM4: 42, PM5: 36, 
+UFS INQUIRY ID: TOSHIBA THGJFCT0T44BAKLB0100
+UFS Boot LUN: 1
+HW Wdog Setting from PCD : Disabled
+DisplayDxe: K11A PlatformClientInitFunc done!
+DispalyDxe: id1: 0, id2: 1, GetPanelId: lcd id = 0x4
+DispalyDxe: GetOledPmicId: oled pmic id = 0x2
+DispalyDxe: Set boot service variable <DisplayOledPanelId> = androidboot.oled_panel_id=0B
+DispalyDxe: Set boot service variable <DisplayOledPmicId> = androidboot.oled_pmic_id=0A
+J2 DSI panel id:0x40
+DisplayDxe: J2S MP 42 02 0a amoled dsc cmd
+DisplayDxe: Resolution 1080x2340 (1 intf)
+Overriding PIL cfg by caller
+pil-SPSS failed to validate firmware metadata return Device Error
+pil-SPSS Failed to validate metadata
+SPSSDxe:: SPSSDxe_LoadSPSS ProcessPilImageExt = Load Error 
+Read Dsi White Color Coordinate Register: 01 F4 03 00 00 03 01 05 
+Read White Color Coordinate: 01 F4 03 00 00 03 01 05 
+DispalyDxe: Set boot service variable <DisplayOledPanelWp> = androidboot.oled_wp=01f4030000030105
+[VibratorDxe]: VibratorEntryPoint enter
+2, 2, 2, 2, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102437 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102437 
+2, PmicDxe:: PmicSchgSetChargerDefaultSetting Setting ICL = 500 mA 
+2, PmicDxe:: PmicSchgInitialChargerCheckup APSD done status: 1, Port Type = 2 
+2, PmicDxe:: PmicSchgInitialChargerCheckup Setting ICL = 1500 mA (port type = 2)
+2, 2, QcomChargerDxe:: ChargerPlatform_Init Enabled WDOG.
+UsbConfigLibOpenProtocols: PMI version (0x20)
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 0, mode 0
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+2, UsbConfigInit: UsbConfigInit, not start on port: 1, mode 0
+UsbConfigPortsQueryConnectionChange: usbport->connectstate: ATT
+2, APC1 IDDQ WC 0 , L2:0, CPU[0]:175, CPU[1]:175, CPU[2]:175, CPU[3]:175
+ APC1 Total 700
+LoadSys  TIME 0ms
+tsens  TIME 2ms
+scm  TIME 3ms
+Load CPU 0 Slp: 0x61, Int: 0x1F
+Load CPU 1 Slp: 0xE0, Int: 0xFFFFFF65
+Load CPU 2 Slp: 0xC1, Int: 0xFFFFFEEA
+Load CPU 3 Slp: 0x107, Int: 0xFFFFFFB1
+Load GPU 0 Slp: 0xB7, Int: 0x145 adc_min:0x1BB adc_max:0x182
+Load NPU 0 Slp: 0x2A, Int: 0x44
+LmhIsenseInit Pre CPU  TIME 0ms
+GLD IDDQ WC 0
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post CPU  TIME 0ms
+GPU IDDQ 33
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post GPU  TIME 1ms
+Entering in func1 of NPU  TIME 1ms
+NPU IDDQ 40
+LmhIsenseSubSysEntry Post SubSysEntryCb  TIME 0ms
+LmhIsenseSubSysEntry Post LmhIsenseSubSysInit  TIME 0ms
+LmhIsenseInitSubSys Post SubSysEntry  TIME 0ms
+LmhIsenseInitSubSys Post SubSysTrim  TIME 0ms
+LmhIsenseInitSubSys Post SubSysExit  TIME 0ms
+LmhIsenseInit Post NPU  TIME 2ms
+isense  TIME 6ms
+ISENSE TOTAL TIME 6ms
+Disp init wait [ 2931] 
+Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+-----------------------------
+Platform Init  [ 3207] BDS
+INFO: UEFI NV tables are enabled as VOLATILE!
+UEFI Ver   : 5.0.240605.BOOT.XF.3.2-00304-SM8250-2
+Platform           : J2S
+Chip Name          : SM8250
+Chip Ver           : 2.1
+Chip Serial Number : 0x5E840E38
+Silver cluster Core 0 Freq: 1516 MHz
+-----------------------------
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102437 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102437 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+QcomChargerDxe:: ds_status is 00,00,08,03,02,00,00,00
+Ready to write 0x33 to maxim IC!
+RomID = 9F,51,39,14,13,F0,04,20
+crc_low_first = 20
+QcomChargerDxe:: ds_romid is 9F,51,39,14,13,F0,04,20
+QcomChargerDxe:: ds_page0 is FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF,FF
+QcomChargerDxe:: ChargerPlatformFile_ReadBattProfileFile  qcom Battery Profile File Open status = Success 
+QcomChagerDxe: Set boot service variable <BatteryProfileVendor> = androidboot.profile_vendor_id=FF
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102409 
+3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, 3, PmicDxe:: PmicFgSram_ReadBattID: BATT_ID_2 = 102409 
+ChargerLib:: ChargerLibTarget_GetBatteryID BATT_ID_2 = 102409 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+ChargerLib:: ChargerLib_GetErrors pChargingError = 0 
+3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+ChargerLibTarget_GetBatteryStatus:soc:99, current:2, voltage:4405, temp:25
+3, 3, Display_Utils_RenderSplashScreen: hw_country CN, uLogoIndex = 0
+k81 load imagefv logo.img
+ZT3 load imagefv logo.img size:204800
+Setvariable Logo Image returned Success
+Setvariable Logo Image returned LG!!-
+LogoCompressedBlockNum:45 LogoCompressedBytesNum:182415 
+DecompressBufferSize:60653246  ScratchSize:131072
+3, 3, 3, 3, PmicDxe:: PmicFgCommon_ReadBattTemp: BATT_Temp = 25 
+3, 3, UEFI Total : 1371 ms
+POST Time      [ 3587] OS Loader
+Loader Build Info: Jun  5 2024 14:44:27
+VB: RWDeviceState: Succeed using rpmb!
+Unlock token and signature is valid!
+ PON Reason is 1 cold_boot:1
+Total DDR Size: 0x00000001FBB00000 
+platform: 0x2D, version: 0x90000
+getting IsColdBoot reset status: 1, key: 0
+KeyPress:0, BootReason:0
+Fastboot=0, Recovery:1, Exaid:0
+GetVmData: No Vm data present! Status = (0x3)
+VM Hyp calls not present
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+3, A/B retry count NOT decremented
+Booting from slot (_a)
+Booting Into Recovery Mode
+Loading Image Start : 3622 ms
+Loading Image Done : 3623 ms
+Total Image Read size : 4096 Bytes
+Load Image vbmeta_a total time: 1 ms 
+avb_vbmeta_image.c:206: ERROR: Hash does not match!
+avb_slot_verify.c:577: ERROR: vbmeta_a: Error verifying vbmeta image: HASH_MISMATCH
+Load Image boot_a total time: 209 ms 
+Load Image dtbo_a total time: 36 ms 
+Load Image vendor_boot_a total time: 106 ms 
+GetHandleInfo: No media!
+AvbGetSizeOfPartition: GetHandleInfo failedVB2: Authenticate complete! boot state is: orange
+VB2: boot state: orange(1)
+Display_Utils_ShowCustLogo: hw_country CN, PictureIndex = 2
+Picture 2 Successfully Loaded
+display picture 2  [ 4109]
+fatal error is not set
+Memory Base Address: 0x80000000
+Apply Overlay total time: 434 ms 
+ChargerLib:: ChargerLibTarget_IsChargingSupported PlatformType = 45: ChargerHW = 1, GaugeHW = 1 
+4, uart_switch: NOT_SET
+VB: RWDeviceState: read_req err ! status: 0 read status: -15 
+VBRwDevice failed with: 00000050
+Unable to read display cmdline: 00000050
+VB: readDebugPolicy: ScmSipSysCall Status: (0x7)
+Error Get DebugPolicy: Device Error
+Cmdline: console=ttyMSM0,115200n8 androidboot.hardware=qcom androidboot.console=ttyMSM0 androidboot.memcg=1 lpm_levels.sleep_disabled=1 video=vfb:640x400,bpp=32,memsize=3072000 msm_rtb.filter=0x237 service_locator.enable=1 androidboot.usbcontroller=a60000
+RAM Partitions
+Add Base: 0x0000000080000000 Available Length: 0x000000003BB00000 
+Add Base: 0x0000000180000000 Available Length: 0x0000000100000000 
+Add Base: 0x00000000C0000000 Available Length: 0x00000000C0000000 
+ERROR: Could not get splash memory region node
+pureason = 80001
+Update Device Tree total time: 62 ms 
+Shutting Down UEFI Boot Services: 4686 ms
+Start EBS        [ 4686] 

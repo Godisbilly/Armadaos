@@ -1,0 +1,15 @@
+DCS 0a: 0x9C
+DCS 52: 0x00,0x00
+event0
+event1
+event2
+event3
+event4
+event5
+/system/bin/getevent
+/system/bin/sendevent
+-r--r--r-- 1 root root 4096 2026-12-02 06:53 /sys/class/backlight/panel0-backlight/actual_brightness
+-rw-r--r-- 1 root root 4096 2026-12-02 06:53 /sys/class/backlight/panel0-backlight/brightness
+[    2.662076] [drm:dsi_panel_update_backlight] [msm-dsi-info]: set backlight from 0 to 300
+[   62.788592] [drm:dsi_panel_update_backlight] [msm-dsi-info]: set backlight from 300 to 5
+[   64.836658] [drm:dsi_panel_update_backlight] [msm-dsi-info]: set backlight from 5 to 0

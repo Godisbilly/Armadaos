@@ -1,0 +1,19 @@
+Installation: fastboot flash boot_b then fastboot reboot (no RAM image for this run).
+Host image / boot_b first 39653376 bytes SHA256: d036cb0d534ed0f3ba1eeaee609546daf7ca1b9df9dfb35d21a03360034a3c90
+Previous RAM boot ID: 4bb1f7d3-1713-4e4c-8c98-c8e74610443b
+Normal B boot ID: a061ad40-9b57-4c46-a545-26ac19ac12d1
+Root: /dev/sda35 ext4 6d0d26e0-0195-45b8-ae8c-8758ebf563d8
+Kernel: 7.2.0-rc5-sm8250-modem+
+graphical.target / sddm / gamescope-session-plus@steam: active / active / active
+Processes: gamescope-wl, steam, steamwebhelper
+KWin unit environment: LD_LIBRARY_PATH=/usr/local/lib/armada-kwin-6.7.5
+boot_a, vendor_boot_a, dtbo_a, dtbo_b: matched pre-v9-partitions.sha256
+[39.230397] thyme-v9: adopted without decoder writes
+[39.233906] probe-sample: power_len=1 power=0c pixfmt_len=1 pixfmt=07 dbv_len=2 dbv=0000 id=008000
+Observed: black screen. Host requested brightness 1535; unblank from 4 to 0 and replay of same brightness: power=0c dbv=0000.
+Normal boot graphical acceptance: FAILED. USB SSH was available. Wi-Fi profile rejected because its bound MAC differed; user requested no Wi-Fi changes.
+
+Same file booted via fastboot boot; no further flash. RAM boot ID: 1fefe9a0-2dad-4df4-a0a1-f1fe555cd153
+[38.655216] probe-sample: power_len=1 power=9c pixfmt_len=1 pixfmt=07 dbv_len=2 dbv=0218 id=008000
+Later: power_len=1 power=9c dbv_len=2 dbv=05ff; graphical.target, sddm and gamescope-session-plus@steam all active.
+User observed scrolling boot text, Preparing ArmadaOS, Steam game screen and login page. Left running this RAM session; no proxy or Wi-Fi profile changes.

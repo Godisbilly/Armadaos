@@ -1,0 +1,50 @@
+Sending 'boot_b' (38734 KB)                        OKAY [  0.899s]
+Writing 'boot_b'                                   OKAY [  0.058s]
+Finished. Total time: 0.997s
+Erasing 'dtbo_b'                                   OKAY [  0.005s]
+Finished. Total time: 0.013s
+******** Did you mean to fastboot format this f2fs partition?
+Erasing 'userdata'                                 OKAY [  0.027s]
+Finished. Total time: 0.039s
+Warning: skip copying userdata image avb footer due to sparse image.
+Sending sparse 'userdata' 1/17 (783088 KB)         OKAY [ 18.948s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 2/17 (783953 KB)         OKAY [ 19.317s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 3/17 (784432 KB)         OKAY [ 19.150s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 4/17 (783089 KB)         OKAY [ 19.238s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 5/17 (786142 KB)         OKAY [ 19.032s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 6/17 (785039 KB)         OKAY [ 19.072s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 7/17 (782700 KB)         OKAY [ 18.961s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 8/17 (786236 KB)         OKAY [ 19.180s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 9/17 (786197 KB)         OKAY [ 19.597s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 10/17 (782433 KB)        OKAY [ 19.646s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 11/17 (784589 KB)        OKAY [ 19.219s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 12/17 (784417 KB)        OKAY [ 19.171s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 13/17 (785035 KB)        OKAY [ 19.281s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 14/17 (784733 KB)        OKAY [ 20.807s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 15/17 (786205 KB)        OKAY [ 19.230s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 16/17 (784949 KB)        OKAY [ 19.639s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Sending sparse 'userdata' 17/17 (747319 KB)        OKAY [ 18.309s]
+Writing 'userdata'                                 OKAY [  0.001s]
+Finished. Total time: 329.487s
+Setting current slot to 'b'                        OKAY [  0.033s]
+Finished. Total time: 8.432s
+current-slot: b
+Rebooting                                          OKAY [  0.000s]
+Finished. Total time: 0.001s
+INSTALL_REBOOT_OK

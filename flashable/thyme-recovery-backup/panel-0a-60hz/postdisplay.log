@@ -1,0 +1,9 @@
+armada@thyme-panel-0a-postdisplay
+[   38.932656] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake stage=after-display-on len=1 power=0c
+[   38.932810] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake on-table completed
+[   38.932983] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake stage=after-pps len=1 power=0c
+[   38.933149] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake stage=after-compression-28ms len=1 power=0c
+power_len=1 power=0c dbv_len=2 dbv=0000
+connected
+On
+active

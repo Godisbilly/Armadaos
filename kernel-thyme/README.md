@@ -6,6 +6,11 @@ Armada 的 thyme 变体**不使用** armada-packages 的 kernel.org 构建。内
 - 仓库：<https://github.com/yuweiyuan8/linux-xiaomi-thyme-mainline>
 - 分支：`master`（7.2.0-rc5 base，见 `BUILD.env`）
 
+> 本机能普通重启亮屏的 J2S 0A 修复**还没有**进这里的构建输入。
+> 源码在 `flashable/thyme-j2s-0a-normal-boot/`，结论见
+> [实机复盘](../docs/thyme-flash-retrospective.zh-CN.md)。
+> 用当前流水线重新导出，得不到那块已经验收的屏。
+
 板级 DTS（`sm8250-xiaomi-thyme.dts`）、CSOT MP42020B DSC 面板驱动、
 ST FTS 触摸控制器（内核态输入设备，无需 sheng 那样的用户态守护进程）、
 WCD938x + CS35L41 音频、SMB2 电池/充电、SDX55 外置基带、

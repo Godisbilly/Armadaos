@@ -1,0 +1,51 @@
+diff --git a/panel-j2s-0a.c b/panel-j2s-0a.c
+index 3839a5b..fc0f459 100644
+--- a/panel-j2s-0a.c
++++ b/panel-j2s-0a.c
+@@ -54,11 +54,45 @@ static void j2s_mp_42_02_0a_dsc_reset(struct j2s_mp_42_02_0a_dsc *ctx)
+ 	usleep_range(10000, 11000);
+ }
+ 
++struct j2s_cmd {
++	u8 dtype;
++	u8 len;
++	u8 payload[8];
++};
++
++/*
++ * Send one vendor command group as a single command-DMA burst.
++ * All records except the last carry MIPI_DSI_MSG_CHAIN so the msm
++ * DSI host stages them in the command buffer and kicks the DMA
++ * engine once, matching downstream last_command=0 grouping.
++ */
++static int j2s_send_group(struct j2s_mp_42_02_0a_dsc *ctx,
++			  const struct j2s_cmd *cmds, unsigned int num)
++{
++	unsigned int i;
++
++	for (i = 0; i < num; i++) {
++		struct mipi_dsi_msg msg = {
++			.type = cmds[i].dtype,
++			.flags = MIPI_DSI_MSG_USE_LPM |
++				 (i + 1 < num ? MIPI_DSI_MSG_CHAIN : 0),
++			.tx_len = cmds[i].len,
++			.tx_buf = cmds[i].payload,
++		};
++		int ret = mipi_dsi_host_transfer(ctx->dsi->host, &msg);
++
++		if (ret < 0)
++			return ret;
++	}
++
++	return 0;
++}
++
+ static int j2s_mp_42_02_0a_dsc_on(struct j2s_mp_42_02_0a_dsc *ctx)
+ {
+ 	struct mipi_dsi_multi_context dsi_ctx = { .dsi = ctx->dsi };
+ 
+-#include "thyme-0a-60hz-on.inc"
++#include "thyme-0a-60hz-on-grouped.inc"
+ 
+ 	return dsi_ctx.accum_err;
+ }

@@ -1,0 +1,55 @@
+--- a/drivers/gpu/drm/panel/panel-j2s-0a.c
++++ b/drivers/gpu/drm/panel/panel-j2s-0a.c
+@@ -120,28 +120,13 @@
+ static int j2s_mp_42_02_0a_dsc_prepare(struct drm_panel *panel)
+ {
+ 	struct j2s_mp_42_02_0a_dsc *ctx = to_j2s_mp_42_02_0a_dsc(panel);
+-	struct drm_dsc_picture_parameter_set pps;
+-	int ret;
+ 
+ 	mutex_lock(&ctx->lock);
+-	/*
+-	 * Inherit+PPS mode: adopt the bootloader-lit panel (no reset,
+-	 * no init table), but program the panel decoder with the exact
+-	 * PPS our encoder uses, so stream and decoder agree.
+-	 */
+-	drm_dsc_pps_payload_pack(&pps, &ctx->dsc);
+-	ret = mipi_dsi_picture_parameter_set(ctx->dsi, &pps);
+-	if (ret < 0)
+-		dev_err(panel->dev, "inherit-pps: PPS send failed: %d\n", ret);
+-
+-	ret = mipi_dsi_compression_mode(ctx->dsi, true);
+-	if (ret < 0)
+-		dev_err(panel->dev, "inherit-pps: compression mode failed: %d\n", ret);
+-
++	/* Keep the decoder inherited from firmware; leave the v8 settling delay intact. */
+ 	msleep(28);
+ 	ctx->prepared = true;
+ 	mutex_unlock(&ctx->lock);
+-	dev_info(&ctx->dsi->dev, "thyme-wake inherit-pps: panel adopted, PPS+compression sent\n");
++	dev_info(&ctx->dsi->dev, "thyme-v9: adopted without decoder writes\n");
+ 	return 0;
+ }
+ 
+@@ -334,18 +319,16 @@
+ 		return dev_err_probe(dev, ret, "Failed to attach to DSI host\n");
+ 	}
+ 
+-	/*
+-	 * Inherit-mode instrumentation: sample the panel while it is still
+-	 * in the bootloader-established state (link idle, before any
+-	 * modeset). Tells us what XBL actually left behind.
+-	 */
++	/* Timestamp the diagnostic BTA window separately from the modeset. */
+ 	{
+ 		u8 pwr = 0, pixfmt = 0, dbv[2] = {}, id[3] = {};
+ 		ssize_t lp, lf, lb, li;
+ 
++		dev_info(dev, "thyme-v9: diagnostic reads begin\n");
+ 		lp = mipi_dsi_dcs_read(dsi, MIPI_DCS_GET_POWER_MODE, &pwr, 1);
+ 		lf = mipi_dsi_dcs_read(dsi, MIPI_DCS_GET_PIXEL_FORMAT, &pixfmt, 1);
+ 		lb = mipi_dsi_dcs_read(dsi, MIPI_DCS_GET_DISPLAY_BRIGHTNESS, dbv, 2);
++		dev_info(dev, "thyme-v9: power/format/brightness read, ID reads begin\n");
+ 		li = mipi_dsi_dcs_read(dsi, 0xda, &id[0], 1);
+ 		li += mipi_dsi_dcs_read(dsi, 0xdb, &id[1], 1);
+ 		li += mipi_dsi_dcs_read(dsi, 0xdc, &id[2], 1);

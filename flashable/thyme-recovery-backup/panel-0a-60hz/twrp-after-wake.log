@@ -1,0 +1,11 @@
+brightness=300
+actual_brightness=0
+panel_name=mdss_dsi_j2s_mp_42_02_0a_dsc_cmd
+fps: 59.804 vsync_period_ns:16721134 panel_mode:dsi_cmd panel_type:primary
+DCS 0a: 0x9C
+DCS 52: 0x01,0x2C
+DCS 0c: 0x07
+[    2.662076] [drm:dsi_panel_update_backlight] [msm-dsi-info]: set backlight from 0 to 300
+[   62.788592] [drm:dsi_panel_update_backlight] [msm-dsi-info]: set backlight from 300 to 5
+[   64.836658] [drm:dsi_panel_update_backlight] [msm-dsi-info]: set backlight from 5 to 0
+[  654.965335] [drm:dsi_panel_update_backlight] [msm-dsi-info]: set backlight from 0 to 300

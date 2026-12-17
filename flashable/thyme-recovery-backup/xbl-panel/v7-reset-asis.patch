@@ -1,0 +1,11 @@
+--- a/drivers/gpu/drm/panel/panel-j2s-0a.c
++++ b/drivers/gpu/drm/panel/panel-j2s-0a.c
+@@ -277,7 +277,7 @@
+ 		return ret;
+ 	}
+ 
+-	ctx->reset_gpio = devm_gpiod_get(dev, "reset", GPIOD_OUT_HIGH);
++	ctx->reset_gpio = devm_gpiod_get(dev, "reset", GPIOD_ASIS);
+ 	if (IS_ERR(ctx->reset_gpio))
+ 		return dev_err_probe(dev, PTR_ERR(ctx->reset_gpio),
+ 				     "Failed to get reset-gpios\n");

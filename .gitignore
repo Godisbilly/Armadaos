@@ -6,3 +6,10 @@ __pycache__/
 *.pyc
 kernel-sheng/out/
 kernel-thyme/out/
+
+# Local flash images and partition dumps (tens of GB). The verified
+# procedure, panel sources and text logs under flashable/ are tracked.
+flashable/**/*.img
+flashable/**/*.simg
+flashable/**/*.gz
+flashable/**/*.rpm

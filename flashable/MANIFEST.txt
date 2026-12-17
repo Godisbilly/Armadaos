@@ -1,0 +1,7 @@
+Armada (container-exported, no OTA) — ghcr.io/godisbilly/armadaos:thyme-latest
+device: Xiaomi Mi 10S (sm8250-xiaomi-thyme)
+root: PARTLABEL=userdata ext4 growfs (single partition)
+boot: boot_b.img --base 0x00000000 --pagesize 2048 --kernel_offset 0x10000000 --tags_offset 0x10000000 --header_version 1; cmdline: root=PARTLABEL=userdata rw rootwait console=tty0 quiet
+kernel: 7.2.0-rc5-sm8250-modem+
+touch: in-kernel ST FTS (st,fts input device)
+audio: UCM2 conf.d/sm8250/XIAOMI-UMI-WCD9380-CS35L41-VA-DMIC (device-validated)

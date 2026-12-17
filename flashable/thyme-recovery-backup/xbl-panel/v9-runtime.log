@@ -1,0 +1,16 @@
+crtc:94 width:1080 height:2340
+	mixer:0 ctl:0 width:1080 height:2340
+	fb:97 image format:XR24 wxh:1080x2340 cpp[0]:4 cpp[1]:0 cpp[2]:0 cpp[3]:0 
+	dst x:   0 dst_y:   0 dst_w:1080 dst_h:2340
+[   39.317106] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-v9: diagnostic reads begin
+[   39.317261] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-v9: power/format/brightness read, ID reads begin
+[   39.317408] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake probe-sample: power_len=-22 power=00 pixfmt_len=-22 pixfmt=00 dbv_len=-22 dbv=0000 id=000000
+[   39.334548] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-v9: adopted without decoder writes
+power_len=1 power=9c dbv_len=2 dbv=05ff
+flip_begin_uptime=96.70
+intf:1  wb:-1  vsync:    1215     underrun:       0    frame_done_cnt:0mode: INTF_MODE_CMD
+CRTC=94 original=97 A=99 B=100
+completed=96 restore target=97 rc=0
+flip_end_uptime=116.13
+intf:1  wb:-1  vsync:    1671     underrun:       0    frame_done_cnt:0mode: INTF_MODE_CMD
+power_len=1 power=9c dbv_len=2 dbv=05ff

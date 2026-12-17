@@ -1,0 +1,83 @@
++ cd /home/runner/work/Armadaos/Armadaos/output/mnt/usr/lib/modules/7.2.0-rc5-sm8250-modem+
++ echo '--- st-fts modules:'
+--- st-fts modules:
++ head
++ find . -iname '*fts*' -o -iname '*stfts*'
++ echo '--- touch firmware:'
+--- touch firmware:
++ find /home/runner/work/Armadaos/Armadaos/output/mnt/usr/lib/firmware -iname '*ftb*' -o -iname '*fts*'
++ head -12
++ echo '--- dts touch node:'
+--- dts touch node:
++ strings /home/runner/work/Armadaos/Armadaos/output/mnt/usr/lib/modules/7.2.0-rc5-sm8250-modem+/dtb/qcom/sm8250-xiaomi-thyme.dtb
++ grep -i -E 'fts|touch'
++ head -8
+fts@49
+2st,fts
+xfts_irq
+fts_rst
+st_fts_j2_2.ftb
+fts,cfg_0
+st_fts_j2_2.ftb
+)stm_fts_production_limits_2.csv
++ echo '--- audio firmware:'
+--- audio firmware:
++ ls /home/runner/work/Armadaos/Armadaos/output/mnt/usr/lib/firmware/cirrus
++ head -8
+cs35l41-dsp1-diag-revb2.wmfw
+cs35l41-dsp1-diag-z-RCV-revb2.bin
+cs35l41-dsp1-diag-z-revb2.bin
+cs35l41-dsp1-diag-z-revb2.wmfw
+cs35l41-dsp1-diag-z.bin
+cs35l41-dsp1-diag-z.wmfw
+cs35l41-dsp1-diag.wmfw
+cs35l41-dsp1-spk-prot-RCV-revb2.bin
++ echo '--- usb gadget modules:'
+--- usb gadget modules:
++ find . -path '*gadget*' -name '*.ko*'
++ head -8
++ case "$DEVICE" in
++ echo '--- thyme UCM2:'
+--- thyme UCM2:
++ ls /home/runner/work/Armadaos/Armadaos/output/mnt/usr/share/alsa/ucm2/conf.d/sm8250/
++ head
+AYN Thor Lite.conf
+AirYPro.conf
+HiFi.conf
+PocketMICRO2.conf
+PocketMax.conf
+Qualcomm-RB5-WSA8815-Speakers-DMIC0.conf
+RetroidPocket.conf
+VoiceCall.conf
+XIAOMI-UMI-WCD9380-CS35L41-VA-DMIC.conf
+ayn-ATNThorLite-.conf
++ echo '--- umi DSP firmware:'
+--- umi DSP firmware:
++ ls /home/runner/work/Armadaos/Armadaos/output/mnt/usr/lib/firmware/qcom/sm8250/umi/
++ head
+a650_zap.mbn
+adsp.mbn
+adspr.jsn
+adspua.jsn
+cdsp.mbn
+cdspr.jsn
+slpi.mbn
+slpir.jsn
+slpius.jsn
+venus.mbn
++ echo '--- cirrus firmware:'
+--- cirrus firmware:
++ ls /home/runner/work/Armadaos/Armadaos/output/mnt/usr/lib/firmware/cirrus/
++ head -8
+cs35l41-dsp1-diag-revb2.wmfw
+cs35l41-dsp1-diag-z-RCV-revb2.bin
+cs35l41-dsp1-diag-z-revb2.bin
+cs35l41-dsp1-diag-z-revb2.wmfw
+cs35l41-dsp1-diag-z.bin
+cs35l41-dsp1-diag-z.wmfw
+cs35l41-dsp1-diag.wmfw
+cs35l41-dsp1-spk-prot-RCV-revb2.bin
++ echo '--- audio codec/amp modules:'
+--- audio codec/amp modules:
++ find /home/runner/work/Armadaos/Armadaos/output/mnt/usr/lib/modules/7.2.0-rc5-sm8250-modem+ -iname '*cs35l41*' -o -iname '*wcd93*'
++ head -8

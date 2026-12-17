@@ -1,5 +1,12 @@
 # 刷写 Armada 至小米 10S(thyme)— 内部存储(单系统)
 
+> [!WARNING]
+> 这是导出流水线的通用说明，**不是本机最终验收过的步骤**。
+> 发布版 `boot_b.img` 有双层 initramfs，且面板驱动不能在普通重启时点亮这块 J2S 0A 屏。
+> 本机已用另一份只写 B 槽的修复镜像进入 Steam，过程、踩坑和回退见
+> [实机复盘](thyme-flash-retrospective.zh-CN.md)。
+> 已经能开机的设备不要跑下文的 `flash.sh` 或 `erase userdata`。
+
 这是 Armada 面向小米 10S(codename `thyme`,SM8250 / 骁龙 870)的内部存储
 构建路径,与 sheng(小米平板 6S Pro)变体同构:
 

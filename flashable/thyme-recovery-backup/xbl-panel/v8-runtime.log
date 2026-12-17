@@ -1,0 +1,17 @@
+power_len=1 power=9c dbv_len=2 dbv=05ff
+crtc:94 width:1080 height:2340
+	mixer:0 ctl:0 width:1080 height:2340
+	fb:97 image format:XR24 wxh:1080x2340 cpp[0]:4 cpp[1]:0 cpp[2]:0 cpp[3]:0 
+	dst x:   0 dst_y:   0 dst_w:1080 dst_h:2340
+intf:1  wb:-1  vsync:    1219     underrun:       0    frame_done_cnt:0mode: INTF_MODE_CMD
+[   39.058008] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake inherit-pps: panel adopted, PPS+compression sent
+[   39.058466] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake probe-sample: power_len=1 power=9c pixfmt_len=1 pixfmt=07 dbv_len=2 dbv=0218 id=008000
+power_len=1 power=9c dbv_len=2 dbv=05ff
+intf:1  wb:-1  vsync:    1223     underrun:       0    frame_done_cnt:0mode: INTF_MODE_CMD
+CRTC=94 original=97 A=99 B=100
+completed=96 restore target=97 rc=0
+intf:1  wb:-1  vsync:    1695     underrun:       0    frame_done_cnt:0mode: INTF_MODE_CMD
+power_len=1 power=9c dbv_len=2 dbv=05ff
+matched_timeouts=0
+[   39.058329] armada kernel: msm_dsi ae94000.dsi: DSI error: status=0x0 fifo=0x11111310 timeout=0x0 ack=0x1000020
+[   39.058457] armada kernel: dsi_err_worker: status=4

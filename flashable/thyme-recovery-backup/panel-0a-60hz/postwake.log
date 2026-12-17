@@ -1,0 +1,9 @@
+armada@thyme-panel-0a-postwake
+[   39.557890] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake stage=sleep-out-plus-100ms len=1 power=08
+[   39.558069] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake on-table completed
+[   39.558242] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake PPS transfer completed
+[   39.558403] armada kernel: panel-j2s-mp-42-02-0a-dsc ae94000.dsi.0: thyme-wake compression setup completed
+power_len=1 power=0c dbv_len=2 dbv=0000
+connected
+On
+active

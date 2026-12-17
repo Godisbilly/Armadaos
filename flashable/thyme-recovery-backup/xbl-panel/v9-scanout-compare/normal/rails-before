@@ -1,0 +1,2 @@
+name=vreg_l2a_3p1 state=enabled num_users=2 microvolts=3072000 
+name=vreg_l14a_1p8 state=unknown num_users=0 microvolts=1800000 
